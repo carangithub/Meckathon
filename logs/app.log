@@ -1,0 +1,396 @@
+2025-09-25 10:55:40,404 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:55:40,406 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:55:40,406 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:55:40,406 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,427 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,431 - __main__ - INFO - 
+2025-09-25 10:55:40,438 - __main__ - INFO - 
+2025-09-25 10:55:40,441 - __main__ - INFO - 
+2025-09-25 10:55:40,442 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,454 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:55:40,454 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:55:40,455 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:55:43,390 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:55:43,391 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:55:43,391 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:55:43,391 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,393 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,395 - __main__ - INFO - 
+2025-09-25 10:55:43,401 - __main__ - INFO - 
+2025-09-25 10:55:43,404 - __main__ - INFO - 
+2025-09-25 10:55:43,404 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,411 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:55:43,413 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:56:43,999 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:56:44,001 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:56:44,001 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:56:44,001 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,003 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,005 - __main__ - INFO - 
+2025-09-25 10:56:44,013 - __main__ - INFO - 
+2025-09-25 10:56:44,016 - __main__ - INFO - 
+2025-09-25 10:56:44,017 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,028 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:56:44,028 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:56:44,029 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:56:46,160 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:56:46,162 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:56:46,162 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:56:46,162 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,164 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,166 - __main__ - INFO - 
+2025-09-25 10:56:46,172 - __main__ - INFO - 
+2025-09-25 10:56:46,175 - __main__ - INFO - 
+2025-09-25 10:56:46,176 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,183 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:56:46,185 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:57:27,229 - __main__ - INFO - Processing career guidance request: How do I start a tech startup?... (complexity: low)
+2025-09-25 10:57:57,500 - __main__ - INFO - AI response generated successfully on attempt 1
+2025-09-25 10:57:57,502 - __main__ - INFO - Enhanced career guidance completed successfully in 30.27s
+2025-09-25 10:57:57,503 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:57:57] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:05:16,601 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 11:05:16,602 - __main__ - INFO - Enhanced Flask application created successfully
+2025-09-25 11:05:16,602 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 11:05:16,602 - __main__ - INFO - Debug mode: True
+2025-09-25 11:05:16,602 - __main__ - INFO - Windows compatibility mode enabled
+2025-09-25 11:05:16,614 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:05:16,614 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:05:16,615 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:05:18,136 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 11:05:18,137 - __main__ - INFO - Enhanced Flask application created successfully
+2025-09-25 11:05:18,137 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 11:05:18,137 - __main__ - INFO - Debug mode: True
+2025-09-25 11:05:18,137 - __main__ - INFO - Windows compatibility mode enabled
+2025-09-25 11:05:18,145 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:05:18,149 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:05:24,908 - __main__ - INFO - Processing career guidance request (complexity: low)
+2025-09-25 11:05:51,933 - __main__ - INFO - AI response generated on attempt 1
+2025-09-25 11:05:51,935 - __main__ - INFO - Career guidance completed successfully in 27.03s
+2025-09-25 11:05:51,936 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:05:51] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:07:11,403 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:07:11] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:07:14,466 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:07:14] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:07:16,493 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:07:16] "GET /api/v1/examples HTTP/1.1" 200 -
+2025-09-25 11:07:18,526 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:07:18] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 11:07:20,576 - __main__ - INFO - Processing career guidance request (complexity: medium)
+2025-09-25 11:07:46,028 - __main__ - INFO - AI response generated on attempt 1
+2025-09-25 11:07:46,030 - __main__ - INFO - Career guidance completed successfully in 25.45s
+2025-09-25 11:07:46,030 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:07:46] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:07:50,064 - __main__ - INFO - Processing career guidance request (complexity: low)
+2025-09-25 11:08:20,551 - __main__ - INFO - AI response generated on attempt 1
+2025-09-25 11:08:20,553 - __main__ - INFO - Career guidance completed successfully in 30.49s
+2025-09-25 11:08:20,553 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:20] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:08:24,116 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:24] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:08:26,131 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:26] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:08:28,169 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:28] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:08:30,233 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:30] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:08:32,273 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:08:32] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:16:33,582 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:16:34,445 - httpx - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2025-09-25 11:16:34,474 - __main__ - INFO - Google GenAI SDK initialized successfully
+2025-09-25 11:16:34,475 - __main__ - INFO - Fixed Flask application created successfully - All issues resolved
+2025-09-25 11:16:34,475 - __main__ - INFO - Starting Fixed Career Guidance API on 0.0.0.0:5000
+2025-09-25 11:16:34,486 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:16:34,486 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:16:34,487 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:16:35,220 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:16:37,136 - httpx - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models "HTTP/1.1 200 OK"
+2025-09-25 11:16:37,139 - __main__ - INFO - Google GenAI SDK initialized successfully
+2025-09-25 11:16:37,140 - __main__ - INFO - Fixed Flask application created successfully - All issues resolved
+2025-09-25 11:16:37,140 - __main__ - INFO - Starting Fixed Career Guidance API on 0.0.0.0:5000
+2025-09-25 11:16:37,147 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:16:37,149 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:17:26,706 - __main__ - INFO - Processing career guidance: How do I start a tech startup?...
+2025-09-25 11:17:26,706 - __main__ - ERROR - Error in career guidance: module 'google.genai' has no attribute 'GenerationConfig'
+2025-09-25 11:17:26,707 - __main__ - ERROR - Traceback: Traceback (most recent call last):
+  File "C:\Users\caran\PycharmProjects\Meckathon\app.py", line 497, in career_guidance
+    generation_config = genai.GenerationConfig(
+                        ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'google.genai' has no attribute 'GenerationConfig'
+
+2025-09-25 11:17:26,707 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:17:26] "[35m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 500 -
+2025-09-25 11:23:22,046 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:23:22,430 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:23:23,300 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:23:23,301 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:23:23,301 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:23:23,302 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:23:23,302 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:23:23,313 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:23:23,313 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:23:23,313 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:23:24,043 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:23:24,434 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:23:26,398 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:23:26,399 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:23:26,399 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:23:26,400 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:23:26,400 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:23:26,407 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:23:26,410 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:23:33,512 - __main__ - INFO - Processing career guidance: How do I start a tech startup?...
+2025-09-25 11:23:33,512 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:23:48,698 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:23:48,698 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:23:48,699 - __main__ - INFO - Career guidance completed successfully in 15.19s
+2025-09-25 11:23:48,700 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:23:48] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:26:25,242 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:26:27,279 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:26:27,280 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:26:27,280 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:26:27] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:26:29,304 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:26:30,123 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:26:30,124 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:26:30,124 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:26:30] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:26:32,149 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:26:32] "GET /api/v1/examples HTTP/1.1" 200 -
+2025-09-25 11:26:34,199 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:26:34] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 11:26:36,260 - __main__ - INFO - Processing career guidance: I'm a Python developer with 3 years experience. How do I transition to data science?...
+2025-09-25 11:26:36,260 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:26:52,170 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:26:52,196 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:26:52,196 - __main__ - INFO - Career guidance completed successfully in 15.94s
+2025-09-25 11:26:52,197 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:26:52] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:26:57,246 - __main__ - INFO - Processing career guidance: What leadership skills should I develop to become a senior manager?...
+2025-09-25 11:26:57,246 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:27:13,833 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:27:13,847 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:27:13,848 - __main__ - INFO - Career guidance completed successfully in 16.60s
+2025-09-25 11:27:13,848 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:27:13] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:27:18,908 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:27:18] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:27:20,968 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:27:20] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:27:23,015 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:27:23] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:28:08,229 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:28:08] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 11:28:45,712 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:28:46,104 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:28:48,036 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:28:48,036 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:28:48,036 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:28:48,037 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:28:48,037 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:28:48,049 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:28:48,049 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:28:48,050 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:28:48,766 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:28:49,146 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:28:49,896 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:28:49,907 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:28:49,907 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:28:49,908 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:28:49,908 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:28:49,916 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:28:49,918 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:29:07,314 - __main__ - INFO - Processing career guidance: I'm a 15-year veteran software architect currently earning $180K, leading a team of 12 engineers at ...
+2025-09-25 11:29:07,314 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:29:24,138 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:29:24,152 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:29:24,152 - __main__ - INFO - Career guidance completed successfully in 16.84s
+2025-09-25 11:29:24,152 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:29:24] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:30:31,074 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:30:33,150 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:30:33,151 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:30:33,151 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:30:33] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:30:35,177 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:30:35,989 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:30:35,990 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:30:35,990 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:30:35] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 11:30:38,016 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:30:38] "GET /api/v1/examples HTTP/1.1" 200 -
+2025-09-25 11:30:40,038 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:30:40] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 11:30:42,051 - __main__ - INFO - Processing career guidance: I'm a Python developer with 3 years experience. How do I transition to data science?...
+2025-09-25 11:30:42,051 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:30:56,482 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:30:56,499 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:30:56,499 - __main__ - INFO - Career guidance completed successfully in 14.45s
+2025-09-25 11:30:56,500 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:30:56] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:31:01,515 - __main__ - INFO - Processing career guidance: What leadership skills should I develop to become a senior manager?...
+2025-09-25 11:31:01,515 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:31:13,634 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:31:13,649 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:31:13,649 - __main__ - INFO - Career guidance completed successfully in 12.13s
+2025-09-25 11:31:13,650 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:31:13] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:31:18,687 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:31:18] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:31:20,698 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:31:20] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:31:22,724 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:31:22] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 11:38:37,872 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:38:38,256 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:38:40,321 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:38:40,341 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:38:40,341 - __main__ - INFO - Enhanced GenAI client initialized successfully
+2025-09-25 11:38:40,342 - __main__ - INFO - Enhanced Career Guidance AI application created with optimized quality and performance
+2025-09-25 11:38:40,342 - __main__ - INFO - Starting Enhanced Career Guidance AI on 0.0.0.0:5000
+2025-09-25 11:38:40,352 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:38:40,352 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:38:40,353 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:38:41,071 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:38:41,450 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:38:43,400 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:38:43,401 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:38:43,401 - __main__ - INFO - Enhanced GenAI client initialized successfully
+2025-09-25 11:38:43,402 - __main__ - INFO - Enhanced Career Guidance AI application created with optimized quality and performance
+2025-09-25 11:38:43,402 - __main__ - INFO - Starting Enhanced Career Guidance AI on 0.0.0.0:5000
+2025-09-25 11:38:43,410 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:38:43,412 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:38:54,280 - __main__ - INFO - Processing enhanced career guidance: I'm a 15-year veteran software architect currently earning $180K, leading a team...
+2025-09-25 11:38:54,281 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:39:05,661 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:39:05,669 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:39:05,670 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:39:05] "[35m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 503 -
+2025-09-25 11:39:55,662 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:39:56,045 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:39:58,084 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:39:58,084 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:39:58,084 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:39:58,085 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:39:58,085 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:39:58,096 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:39:58,096 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:39:58,097 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:39:58,814 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:39:59,193 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:39:59,918 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:39:59,931 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:39:59,932 - __main__ - WARNING - Client initialized but test response was empty
+2025-09-25 11:39:59,933 - __main__ - INFO - Completely fixed Flask application created - All issues resolved
+2025-09-25 11:39:59,933 - __main__ - INFO - Starting completely fixed API on 0.0.0.0:5000
+2025-09-25 11:39:59,941 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:39:59,944 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:40:03,832 - __main__ - INFO - Processing career guidance: I'm a 15-year veteran software architect currently earning $180K, leading a team of 12 engineers at ...
+2025-09-25 11:40:03,832 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:40:19,239 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:40:19,240 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:40:19,240 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:40:19] "[35m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 500 -
+2025-09-25 11:43:44,825 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:43:44,825 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:43:45,210 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:43:45,210 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:43:47,243 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:43:47,254 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:43:47,254 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-1.5-flash
+2025-09-25 11:43:47,255 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:43:47,265 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:43:47,265 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:43:47,266 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:43:48,013 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:43:48,013 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:43:48,392 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:43:48,392 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:43:51,574 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2025-09-25 11:43:51,575 - __main__ - WARNING - Model gemini-1.5-flash failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-09-25 11:43:51,575 - __main__ - INFO - Testing model: gemini-1.5-pro
+2025-09-25 11:43:51,575 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:43:51,873 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 429 Too Many Requests"
+2025-09-25 11:43:51,883 - __main__ - WARNING - Model gemini-1.5-pro failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0\nPlease retry in 10.89778696s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-pro'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-pro'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-pro'}}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '10s'}]}}
+2025-09-25 11:43:51,883 - __main__ - INFO - Testing model: gemini-2.0-flash-exp
+2025-09-25 11:43:51,883 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:43:53,391 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:43:53,402 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:43:53,402 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-2.0-flash-exp
+2025-09-25 11:43:53,403 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:43:53,410 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:43:53,412 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:43:53,436 - __main__ - INFO - Processing query: I'm a 15-year veteran software architect currently earning $180K, leading a team of 12 engineers at ...
+2025-09-25 11:43:53,436 - __main__ - INFO - Attempting AI generation with model: gemini-2.0-flash-exp
+2025-09-25 11:43:53,436 - __main__ - INFO - Generation attempt 1: Optimal configuration
+2025-09-25 11:43:53,436 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:43:59,705 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:43:59,714 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:43:59,714 - __main__ - INFO - SUCCESS on attempt 1: Got 3635 characters
+2025-09-25 11:43:59,714 - __main__ - INFO - AI generation successful
+2025-09-25 11:43:59,714 - __main__ - INFO - Career guidance completed via ai_generated in 6.28s
+2025-09-25 11:43:59,715 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:43:59] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:44:47,916 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:44:47,916 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:44:48,298 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:44:48,298 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:44:54,794 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:44:54,795 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:44:54,795 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-1.5-flash
+2025-09-25 11:44:54,796 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:44:54,807 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:44:54,807 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:44:54,808 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:44:55,522 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:44:55,522 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:44:55,903 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:44:55,904 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:45:00,799 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:45:00,834 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:45:00,835 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-1.5-flash
+2025-09-25 11:45:00,835 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:45:00,843 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:45:00,845 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:47:38,768 - werkzeug - INFO -  * Detected change in 'C:\\Users\\caran\\PycharmProjects\\Meckathon\\app.py', reloading
+2025-09-25 11:47:38,857 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:48:09,430 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:48:09,430 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:48:09,809 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:48:09,809 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:48:10,419 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:48:10,420 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:48:10,420 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-1.5-flash
+2025-09-25 11:48:10,421 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:48:10,432 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 11:48:10,432 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 11:48:10,433 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 11:48:11,153 - __main__ - INFO - Attempting GenAI client initialization method 1...
+2025-09-25 11:48:11,153 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 11:48:11,529 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 11:48:11,529 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:48:13,260 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:48:13,274 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:48:13,274 - __main__ - INFO - SUCCESS: GenAI client working with model gemini-1.5-flash
+2025-09-25 11:48:13,274 - __main__ - INFO - Bulletproof Career Guidance AI initialized - Guaranteed responses enabled
+2025-09-25 11:48:13,281 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 11:48:13,283 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 11:48:31,446 - __main__ - INFO - Processing query: I'm a 15-year veteran software architect currently earning $180K, leading a team of 12 engineers at ...
+2025-09-25 11:48:31,446 - __main__ - INFO - Attempting AI generation with model: gemini-1.5-flash
+2025-09-25 11:48:31,446 - __main__ - INFO - Generation attempt 1: Optimal configuration
+2025-09-25 11:48:31,446 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 11:48:36,462 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 11:48:36,493 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 11:48:36,494 - __main__ - INFO - SUCCESS on attempt 1: Got 3028 characters
+2025-09-25 11:48:36,494 - __main__ - INFO - AI generation successful
+2025-09-25 11:48:36,494 - __main__ - INFO - Career guidance completed via ai_generated in 5.05s
+2025-09-25 11:48:36,495 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 11:48:36] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 12:42:36,220 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 12:42:36] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 12:43:50,438 - __main__ - INFO - Processing query: i am a full stack developer, what jobs do i apply to?...
+2025-09-25 12:43:50,438 - __main__ - INFO - Attempting AI generation with model: gemini-1.5-flash
+2025-09-25 12:43:50,438 - __main__ - INFO - Generation attempt 1: Optimal configuration
+2025-09-25 12:43:50,438 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 12:43:55,622 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 12:43:55,623 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 12:43:55,623 - __main__ - INFO - SUCCESS on attempt 1: Got 2390 characters
+2025-09-25 12:43:55,623 - __main__ - INFO - AI generation successful
+2025-09-25 12:43:55,623 - __main__ - INFO - Career guidance completed via ai_generated in 5.19s
+2025-09-25 12:43:55,624 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 12:43:55] "POST /api/v1/career-guidance HTTP/1.1" 200 -

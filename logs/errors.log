@@ -1,0 +1,63 @@
+2025-09-25 10:55:40,404 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:55:40,406 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:55:40,406 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:55:40,406 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,427 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,431 - __main__ - INFO - 
+2025-09-25 10:55:40,438 - __main__ - INFO - 
+2025-09-25 10:55:40,441 - __main__ - INFO - 
+2025-09-25 10:55:40,442 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:40,454 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:55:40,454 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:55:40,455 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:55:43,390 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:55:43,391 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:55:43,391 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:55:43,391 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,393 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,395 - __main__ - INFO - 
+2025-09-25 10:55:43,401 - __main__ - INFO - 
+2025-09-25 10:55:43,404 - __main__ - INFO - 
+2025-09-25 10:55:43,404 - __main__ - INFO - ================================================================================
+2025-09-25 10:55:43,411 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:55:43,413 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:56:43,999 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:56:44,001 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:56:44,001 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:56:44,001 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,003 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,005 - __main__ - INFO - 
+2025-09-25 10:56:44,013 - __main__ - INFO - 
+2025-09-25 10:56:44,016 - __main__ - INFO - 
+2025-09-25 10:56:44,017 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:44,028 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:56:44,028 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:56:44,029 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:56:46,160 - __main__ - INFO - Gemini model initialized successfully
+2025-09-25 10:56:46,162 - __main__ - INFO - Enhanced Flask application created successfully with comprehensive error handling
+2025-09-25 10:56:46,162 - __main__ - INFO - Features: Structured responses, advanced prompts, quality validation, robust parsing
+2025-09-25 10:56:46,162 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,164 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,166 - __main__ - INFO - 
+2025-09-25 10:56:46,172 - __main__ - INFO - 
+2025-09-25 10:56:46,175 - __main__ - INFO - 
+2025-09-25 10:56:46,176 - __main__ - INFO - ================================================================================
+2025-09-25 10:56:46,183 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:56:46,185 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:57:27,229 - __main__ - INFO - Processing career guidance request: How do I start a tech startup?... (complexity: low)
+2025-09-25 10:57:57,500 - __main__ - INFO - AI response generated successfully on attempt 1
+2025-09-25 10:57:57,502 - __main__ - INFO - Enhanced career guidance completed successfully in 30.27s
+2025-09-25 10:57:57,503 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:57:57] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 11:17:26,706 - __main__ - ERROR - Error in career guidance: module 'google.genai' has no attribute 'GenerationConfig'
+2025-09-25 11:17:26,707 - __main__ - ERROR - Traceback: Traceback (most recent call last):
+  File "C:\Users\caran\PycharmProjects\Meckathon\app.py", line 497, in career_guidance
+    generation_config = genai.GenerationConfig(
+                        ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'google.genai' has no attribute 'GenerationConfig'
+

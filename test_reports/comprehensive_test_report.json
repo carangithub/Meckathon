@@ -1,0 +1,232 @@
+{
+  "test_execution": {
+    "start_time": "2025-09-25T15:38:51.274749",
+    "total_tests": 5,
+    "passed_tests": 5,
+    "failed_tests": 0,
+    "success_rate": 100.0,
+    "test_duration": 0
+  },
+  "category_analysis": {
+    "Connectivity": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "success_rate": 100.0
+    }
+  },
+  "performance_summary": {
+    "average_response_time": 2.383113638559977,
+    "min_response_time": 2.040619373321533,
+    "max_response_time": 4.086345672607422,
+    "total_measurements": 8
+  },
+  "security_summary": {
+    "total_findings": 6,
+    "total_issues": 11,
+    "critical_issues": 2,
+    "recommendations_count": 13
+  },
+  "detailed_results": [
+    {
+      "test_name": "Basic TCP Connection",
+      "category": "Connectivity",
+      "success": true,
+      "status_code": null,
+      "response_time": null,
+      "error_message": null,
+      "details": {
+        "test_type": "connectivity"
+      },
+      "timestamp": "2025-09-25T15:31:18.638717",
+      "severity": "INFO"
+    },
+    {
+      "test_name": "HTTP Response",
+      "category": "Connectivity",
+      "success": true,
+      "status_code": null,
+      "response_time": null,
+      "error_message": null,
+      "details": {
+        "test_type": "connectivity"
+      },
+      "timestamp": "2025-09-25T15:31:20.656594",
+      "severity": "INFO"
+    },
+    {
+      "test_name": "SSL/TLS Configuration",
+      "category": "Connectivity",
+      "success": true,
+      "status_code": null,
+      "response_time": null,
+      "error_message": null,
+      "details": {
+        "test_type": "connectivity"
+      },
+      "timestamp": "2025-09-25T15:31:20.657301",
+      "severity": "INFO"
+    },
+    {
+      "test_name": "Response Headers",
+      "category": "Connectivity",
+      "success": true,
+      "status_code": null,
+      "response_time": null,
+      "error_message": null,
+      "details": {
+        "test_type": "connectivity"
+      },
+      "timestamp": "2025-09-25T15:31:22.703452",
+      "severity": "INFO"
+    },
+    {
+      "test_name": "Server Information",
+      "category": "Connectivity",
+      "success": true,
+      "status_code": null,
+      "response_time": null,
+      "error_message": null,
+      "details": {
+        "test_type": "connectivity"
+      },
+      "timestamp": "2025-09-25T15:31:24.775786",
+      "severity": "INFO"
+    }
+  ],
+  "security_findings": [
+    {
+      "test": "HTTP Security Headers",
+      "score": 80,
+      "issues": [],
+      "recommendations": [
+        "Add Strict-Transport-Security header for security"
+      ]
+    },
+    {
+      "test": "Input Validation & Sanitization",
+      "score": 88,
+      "issues": [
+        "Security vulnerability: SQL injection - OR was accepted",
+        "Security vulnerability: Command injection - ls was accepted",
+        "Security vulnerability: Command injection - cat was accepted"
+      ],
+      "recommendations": [
+        "Block malicious input: SQL injection - OR",
+        "Block malicious input: Command injection - ls",
+        "Block malicious input: Command injection - cat"
+      ]
+    },
+    {
+      "test": "SQL Injection Protection",
+      "score": 36,
+      "issues": [
+        "SQL payload not blocked: ' OR '1'='1... (status: 200)",
+        "SQL payload not blocked: '; INSERT INTO users VALUES ('... (status: 200)",
+        "SQL payload not blocked: 1' AND 1=1 --... (status: 200)",
+        "SQL payload not blocked: 1' AND 1=2 --... (status: 200)",
+        "SQL payload not blocked: ' OR 1=1#... (status: 200)",
+        "SQL payload not blocked: ' OR 'x'='x... (status: 200)",
+        "SQL payload not blocked: '; EXEC xp_cmdshell('dir'); --... (status: 200)"
+      ],
+      "recommendations": [
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection",
+        "Implement comprehensive SQL injection protection"
+      ]
+    },
+    {
+      "test": "CSRF Protection",
+      "score": 90,
+      "issues": [],
+      "recommendations": []
+    },
+    {
+      "test": "Rate Limiting & DoS Protection",
+      "score": 20,
+      "issues": [],
+      "recommendations": [
+        "Implement rate limiting to prevent DoS attacks"
+      ]
+    },
+    {
+      "test": "Information Disclosure",
+      "score": 90,
+      "issues": [
+        "Server header reveals information: Werkzeug/3.0.1 Python/3.13.7"
+      ],
+      "recommendations": [
+        "Hide server version information"
+      ]
+    }
+  ],
+  "performance_data": [
+    {
+      "test_name": "Health Endpoint",
+      "response_time": 2.0498619079589844,
+      "score": 95.0,
+      "timestamp": "2025-09-25T15:34:58.157313"
+    },
+    {
+      "test_name": "Status Endpoint",
+      "response_time": 2.040619373321533,
+      "score": 70.0,
+      "timestamp": "2025-09-25T15:35:00.201212"
+    },
+    {
+      "test_name": "Examples Endpoint",
+      "response_time": 2.053239345550537,
+      "score": 80,
+      "timestamp": "2025-09-25T15:35:02.259887"
+    },
+    {
+      "test_name": "Career Guidance - Basic",
+      "response_time": 2.047695684432983,
+      "score": 30,
+      "timestamp": "2025-09-25T15:35:17.506498"
+    },
+    {
+      "test_name": "Career Guidance - Advanced",
+      "response_time": 2.0473337173461914,
+      "score": 53,
+      "timestamp": "2025-09-25T15:35:32.651803"
+    },
+    {
+      "test_name": "Career Guidance - Edge Cases",
+      "response_time": 2.0424585342407227,
+      "score": 80,
+      "timestamp": "2025-09-25T15:35:55.539531"
+    },
+    {
+      "test_name": "Response Structure Validation",
+      "response_time": 2.697354873021444,
+      "score": 100,
+      "timestamp": "2025-09-25T15:36:05.634411"
+    },
+    {
+      "test_name": "Content Quality Analysis",
+      "response_time": 4.086345672607422,
+      "score": 0,
+      "timestamp": "2025-09-25T15:36:09.724635"
+    }
+  ],
+  "metadata": {
+    "report_generated": "2025-09-25T15:38:51.280174",
+    "tester_version": "3.0.0-enterprise-grade",
+    "api_base_url": "http://localhost:5000",
+    "test_configuration": {
+      "default_timeout": 30,
+      "long_timeout": 60,
+      "rate_limit_test_duration": 120,
+      "performance_test_iterations": 10,
+      "stress_test_concurrent_users": 10,
+      "max_response_size": 10485760,
+      "expected_response_time": 15.0,
+      "critical_response_time": 30.0
+    }
+  }
+}

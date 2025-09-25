@@ -1,0 +1,353 @@
+2025-09-25 14:10:52,446 - __main__ - INFO - Rate limiting initialized successfully (single worker mode)
+2025-09-25 14:10:52,446 - __main__ - INFO - Security headers initialized successfully
+2025-09-25 14:10:52,446 - __main__ - INFO - Initializing AI with key length: 39 chars
+2025-09-25 14:10:52,446 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 14:10:52,816 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 14:10:52,816 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:10:54,545 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:10:54,547 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:10:54,547 - __main__ - INFO - SUCCESS: Model gemini-1.5-flash is operational
+2025-09-25 14:10:54,547 - __main__ - INFO - AI Status: operational
+2025-09-25 14:10:54,548 - __main__ - INFO - Rate limiting applied to all endpoints
+2025-09-25 14:10:54,548 - __main__ - INFO - Completely debugged Career Guidance AI application initialized
+2025-09-25 14:10:54,548 - __main__ - INFO - ALL PREVIOUS ISSUES RESOLVED
+2025-09-25 14:10:54,557 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 14:10:54,557 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 14:10:54,558 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 14:10:55,357 - __main__ - INFO - Rate limiting initialized successfully (single worker mode)
+2025-09-25 14:10:55,358 - __main__ - INFO - Security headers initialized successfully
+2025-09-25 14:10:55,358 - __main__ - INFO - Initializing AI with key length: 39 chars
+2025-09-25 14:10:55,358 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 14:10:55,731 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 14:10:55,732 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:10:57,500 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:10:57,532 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:10:57,532 - __main__ - INFO - SUCCESS: Model gemini-1.5-flash is operational
+2025-09-25 14:10:57,532 - __main__ - INFO - AI Status: operational
+2025-09-25 14:10:57,533 - __main__ - INFO - Rate limiting applied to all endpoints
+2025-09-25 14:10:57,533 - __main__ - INFO - Completely debugged Career Guidance AI application initialized
+2025-09-25 14:10:57,533 - __main__ - INFO - ALL PREVIOUS ISSUES RESOLVED
+2025-09-25 14:10:57,538 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 14:10:57,540 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 14:11:03,685 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:11:04,342 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:11:04,342 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:11:04,343 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:04] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 14:11:06,390 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:11:07,199 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:11:07,200 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:11:07,200 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:07] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 14:11:09,242 - __main__ - INFO - [e3d7b83a8ee7] Processing career guidance request
+2025-09-25 14:11:09,242 - __main__ - INFO - [e3d7b83a8ee7] JSON parsed successfully
+2025-09-25 14:11:09,242 - __main__ - INFO - [e3d7b83a8ee7] Raw query extracted: 0 chars
+2025-09-25 14:11:09,243 - __main__ - WARNING - [e3d7b83a8ee7] Validation failed: Query is required and cannot be empty
+2025-09-25 14:11:09,243 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:09] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:12,305 - __main__ - INFO - [9c25c4d0af83] Processing career guidance request
+2025-09-25 14:11:12,305 - __main__ - INFO - [9c25c4d0af83] JSON parsed successfully
+2025-09-25 14:11:12,305 - __main__ - WARNING - [9c25c4d0af83] Empty request body
+2025-09-25 14:11:12,306 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:12] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:15,354 - __main__ - INFO - [e1a8e8758f4c] Processing career guidance request
+2025-09-25 14:11:15,354 - __main__ - INFO - [e1a8e8758f4c] JSON parsed successfully
+2025-09-25 14:11:15,354 - __main__ - INFO - [e1a8e8758f4c] Raw query extracted: 2 chars
+2025-09-25 14:11:15,354 - __main__ - WARNING - [e1a8e8758f4c] Validation failed: Query too short. Please provide at least 15 characters for comprehensive career guidance
+2025-09-25 14:11:15,354 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:15] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:18,398 - __main__ - INFO - [7ad93d09e3c0] Processing career guidance request
+2025-09-25 14:11:18,398 - __main__ - INFO - [7ad93d09e3c0] JSON parsed successfully
+2025-09-25 14:11:18,398 - __main__ - INFO - [7ad93d09e3c0] Raw query extracted: 29 chars
+2025-09-25 14:11:18,398 - __main__ - WARNING - [7ad93d09e3c0] Validation failed: Please provide at least 5 words to form a meaningful career question
+2025-09-25 14:11:18,398 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:18] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:21,446 - __main__ - INFO - [192dd096663f] Processing career guidance request
+2025-09-25 14:11:21,446 - __main__ - INFO - [192dd096663f] JSON parsed successfully
+2025-09-25 14:11:21,446 - __main__ - INFO - [192dd096663f] Raw query extracted: 19 chars
+2025-09-25 14:11:21,446 - __main__ - WARNING - [192dd096663f] Validation failed: Please provide at least 5 words to form a meaningful career question
+2025-09-25 14:11:21,447 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:21] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:24,526 - __main__ - INFO - [00a2ce7a1350] Processing career guidance request
+2025-09-25 14:11:24,526 - __main__ - INFO - [00a2ce7a1350] JSON parsed successfully
+2025-09-25 14:11:24,526 - __main__ - INFO - [00a2ce7a1350] Raw query extracted: 23 chars
+2025-09-25 14:11:24,526 - __main__ - WARNING - [00a2ce7a1350] Validation failed: Query contains potentially unsafe content. Please rephrase using professional language
+2025-09-25 14:11:24,526 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:24] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:27,583 - __main__ - INFO - [eafcab8af7c3] Processing career guidance request
+2025-09-25 14:11:27,583 - __main__ - INFO - [eafcab8af7c3] JSON parsed successfully
+2025-09-25 14:11:27,583 - __main__ - INFO - [eafcab8af7c3] Raw query extracted: 76 chars
+2025-09-25 14:11:27,583 - __main__ - WARNING - [eafcab8af7c3] Validation failed: Query contains potentially unsafe content. Please rephrase using professional language
+2025-09-25 14:11:27,583 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:27] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:11:30,597 - __main__ - INFO - [e974c035cad8] Processing career guidance request
+2025-09-25 14:11:30,597 - __main__ - INFO - [e974c035cad8] JSON parsed successfully
+2025-09-25 14:11:30,597 - __main__ - INFO - [e974c035cad8] Raw query extracted: 61 chars
+2025-09-25 14:11:30,606 - __main__ - INFO - [e974c035cad8] Query validated successfully: What leadership skills should I develop for management roles?...
+2025-09-25 14:11:30,606 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:11:38,907 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:11:38,907 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:11:38,907 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:11:38,908 - __main__ - INFO - [e974c035cad8] Response generated successfully
+2025-09-25 14:11:38,908 - __main__ - INFO - [e974c035cad8] Request completed successfully in 8.31s
+2025-09-25 14:11:38,909 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:38] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:11:41,931 - __main__ - INFO - [e863e04d5a3a] Processing career guidance request
+2025-09-25 14:11:41,931 - __main__ - INFO - [e863e04d5a3a] JSON parsed successfully
+2025-09-25 14:11:41,931 - __main__ - INFO - [e863e04d5a3a] Raw query extracted: 57 chars
+2025-09-25 14:11:41,931 - __main__ - INFO - [e863e04d5a3a] Query validated successfully: How can I advance my software engineering career in 2025?...
+2025-09-25 14:11:41,931 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:11:48,168 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:11:48,174 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:11:48,174 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:11:48,174 - __main__ - INFO - [e863e04d5a3a] Response generated successfully
+2025-09-25 14:11:48,174 - __main__ - INFO - [e863e04d5a3a] Request completed successfully in 6.24s
+2025-09-25 14:11:48,175 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:48] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:11:51,220 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:11:52,921 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:11:52,928 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:11:52,929 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:52] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 14:11:54,969 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:54] "GET /api/v1/examples HTTP/1.1" 200 -
+2025-09-25 14:11:57,018 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:57] "GET /api/v1/status HTTP/1.1" 200 -
+2025-09-25 14:11:59,063 - __main__ - INFO - [9f9bbac5a092] Processing career guidance request
+2025-09-25 14:11:59,064 - __main__ - INFO - [9f9bbac5a092] JSON parsed successfully
+2025-09-25 14:11:59,064 - __main__ - INFO - [9f9bbac5a092] Raw query extracted: 182 chars
+2025-09-25 14:11:59,064 - __main__ - WARNING - [9f9bbac5a092] Validation failed: Query contains potentially unsafe content. Please rephrase using professional language
+2025-09-25 14:11:59,064 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:11:59] "[31m[1mPOST /api/v1/career-guidance HTTP/1.1[0m" 400 -
+2025-09-25 14:12:06,098 - __main__ - INFO - [32b9f7d096eb] Processing career guidance request
+2025-09-25 14:12:06,098 - __main__ - INFO - [32b9f7d096eb] JSON parsed successfully
+2025-09-25 14:12:06,098 - __main__ - INFO - [32b9f7d096eb] Raw query extracted: 125 chars
+2025-09-25 14:12:06,099 - __main__ - INFO - [32b9f7d096eb] Query validated successfully: What specific leadership and management skills should I develop to advance from senior developer to ...
+2025-09-25 14:12:06,099 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:12:12,766 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:12:12,780 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:12:12,780 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:12:12,780 - __main__ - INFO - [32b9f7d096eb] Response generated successfully
+2025-09-25 14:12:12,780 - __main__ - INFO - [32b9f7d096eb] Request completed successfully in 6.68s
+2025-09-25 14:12:12,781 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:12:12] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:12:19,817 - __main__ - INFO - [69cc36211c5a] Processing career guidance request
+2025-09-25 14:12:19,817 - __main__ - INFO - [69cc36211c5a] JSON parsed successfully
+2025-09-25 14:12:19,817 - __main__ - INFO - [69cc36211c5a] Raw query extracted: 98 chars
+2025-09-25 14:12:19,817 - __main__ - INFO - [69cc36211c5a] Query validated successfully: How can I advance my technology career in 2025? I have 5 years experience in software development....
+2025-09-25 14:12:19,817 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:12:27,588 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:12:27,598 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:12:27,598 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:12:27,599 - __main__ - INFO - [69cc36211c5a] Response generated successfully
+2025-09-25 14:12:27,599 - __main__ - INFO - [69cc36211c5a] Request completed successfully in 7.78s
+2025-09-25 14:12:27,599 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:12:27] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:12:34,617 - __main__ - INFO - [8e2467599213] Processing career guidance request
+2025-09-25 14:12:34,617 - __main__ - INFO - [8e2467599213] JSON parsed successfully
+2025-09-25 14:12:34,617 - __main__ - INFO - [8e2467599213] Raw query extracted: 58 chars
+2025-09-25 14:12:34,617 - __main__ - INFO - [8e2467599213] Query validated successfully: Career question 1 - what should I do to advance my career?...
+2025-09-25 14:12:34,617 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:12:43,093 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:12:43,100 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:12:43,100 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:12:43,101 - __main__ - INFO - [8e2467599213] Response generated successfully
+2025-09-25 14:12:43,101 - __main__ - INFO - [8e2467599213] Request completed successfully in 8.48s
+2025-09-25 14:12:43,101 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:12:43] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:12:45,650 - __main__ - INFO - [52744340e47f] Processing career guidance request
+2025-09-25 14:12:45,650 - __main__ - INFO - [52744340e47f] JSON parsed successfully
+2025-09-25 14:12:45,650 - __main__ - INFO - [52744340e47f] Raw query extracted: 58 chars
+2025-09-25 14:12:45,651 - __main__ - INFO - [52744340e47f] Query validated successfully: Career question 2 - what should I do to advance my career?...
+2025-09-25 14:12:45,651 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:12:53,805 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:12:53,808 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:12:53,808 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:12:53,809 - __main__ - INFO - [52744340e47f] Response generated successfully
+2025-09-25 14:12:53,809 - __main__ - INFO - [52744340e47f] Request completed successfully in 8.16s
+2025-09-25 14:12:53,809 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:12:53] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:12:56,350 - __main__ - INFO - [ed5fa8c825db] Processing career guidance request
+2025-09-25 14:12:56,350 - __main__ - INFO - [ed5fa8c825db] JSON parsed successfully
+2025-09-25 14:12:56,351 - __main__ - INFO - [ed5fa8c825db] Raw query extracted: 58 chars
+2025-09-25 14:12:56,351 - __main__ - INFO - [ed5fa8c825db] Query validated successfully: Career question 3 - what should I do to advance my career?...
+2025-09-25 14:12:56,351 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:02,543 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:02,554 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:02,554 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:02,555 - __main__ - INFO - [ed5fa8c825db] Response generated successfully
+2025-09-25 14:13:02,555 - __main__ - INFO - [ed5fa8c825db] Request completed successfully in 6.20s
+2025-09-25 14:13:02,555 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:02] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:05,072 - __main__ - INFO - [d30c2745a44a] Processing career guidance request
+2025-09-25 14:13:05,072 - __main__ - INFO - [d30c2745a44a] JSON parsed successfully
+2025-09-25 14:13:05,072 - __main__ - INFO - [d30c2745a44a] Raw query extracted: 58 chars
+2025-09-25 14:13:05,072 - __main__ - INFO - [d30c2745a44a] Query validated successfully: Career question 4 - what should I do to advance my career?...
+2025-09-25 14:13:05,072 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:11,934 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:11,935 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:11,935 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:11,936 - __main__ - INFO - [d30c2745a44a] Response generated successfully
+2025-09-25 14:13:11,936 - __main__ - INFO - [d30c2745a44a] Request completed successfully in 6.86s
+2025-09-25 14:13:11,936 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:11] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:14,475 - __main__ - INFO - [ae9ee2eb0466] Processing career guidance request
+2025-09-25 14:13:14,475 - __main__ - INFO - [ae9ee2eb0466] JSON parsed successfully
+2025-09-25 14:13:14,475 - __main__ - INFO - [ae9ee2eb0466] Raw query extracted: 58 chars
+2025-09-25 14:13:14,475 - __main__ - INFO - [ae9ee2eb0466] Query validated successfully: Career question 5 - what should I do to advance my career?...
+2025-09-25 14:13:14,475 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:20,849 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:20,850 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:20,850 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:20,851 - __main__ - INFO - [ae9ee2eb0466] Response generated successfully
+2025-09-25 14:13:20,851 - __main__ - INFO - [ae9ee2eb0466] Request completed successfully in 6.38s
+2025-09-25 14:13:20,851 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:20] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:23,370 - __main__ - INFO - [5864f9f9824e] Processing career guidance request
+2025-09-25 14:13:23,370 - __main__ - INFO - [5864f9f9824e] JSON parsed successfully
+2025-09-25 14:13:23,370 - __main__ - INFO - [5864f9f9824e] Raw query extracted: 58 chars
+2025-09-25 14:13:23,370 - __main__ - INFO - [5864f9f9824e] Query validated successfully: Career question 6 - what should I do to advance my career?...
+2025-09-25 14:13:23,370 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:29,965 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:29,985 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:29,986 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:29,986 - __main__ - INFO - [5864f9f9824e] Response generated successfully
+2025-09-25 14:13:29,986 - __main__ - INFO - [5864f9f9824e] Request completed successfully in 6.62s
+2025-09-25 14:13:29,986 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:29] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:32,526 - __main__ - INFO - [79c3b5d505ea] Processing career guidance request
+2025-09-25 14:13:32,526 - __main__ - INFO - [79c3b5d505ea] JSON parsed successfully
+2025-09-25 14:13:32,526 - __main__ - INFO - [79c3b5d505ea] Raw query extracted: 58 chars
+2025-09-25 14:13:32,526 - __main__ - INFO - [79c3b5d505ea] Query validated successfully: Career question 7 - what should I do to advance my career?...
+2025-09-25 14:13:32,527 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:38,800 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:38,811 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:38,811 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:38,812 - __main__ - INFO - [79c3b5d505ea] Response generated successfully
+2025-09-25 14:13:38,812 - __main__ - INFO - [79c3b5d505ea] Request completed successfully in 6.29s
+2025-09-25 14:13:38,812 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:38] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:41,343 - __main__ - INFO - [0b89bee6cddc] Processing career guidance request
+2025-09-25 14:13:41,343 - __main__ - INFO - [0b89bee6cddc] JSON parsed successfully
+2025-09-25 14:13:41,343 - __main__ - INFO - [0b89bee6cddc] Raw query extracted: 58 chars
+2025-09-25 14:13:41,343 - __main__ - INFO - [0b89bee6cddc] Query validated successfully: Career question 8 - what should I do to advance my career?...
+2025-09-25 14:13:41,343 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:47,574 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:47,575 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:47,575 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:47,576 - __main__ - INFO - [0b89bee6cddc] Response generated successfully
+2025-09-25 14:13:47,576 - __main__ - INFO - [0b89bee6cddc] Request completed successfully in 6.23s
+2025-09-25 14:13:47,576 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:47] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:50,095 - __main__ - INFO - [5fa11242113b] Processing career guidance request
+2025-09-25 14:13:50,095 - __main__ - INFO - [5fa11242113b] JSON parsed successfully
+2025-09-25 14:13:50,095 - __main__ - INFO - [5fa11242113b] Raw query extracted: 58 chars
+2025-09-25 14:13:50,096 - __main__ - INFO - [5fa11242113b] Query validated successfully: Career question 9 - what should I do to advance my career?...
+2025-09-25 14:13:50,096 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:13:57,101 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:13:57,109 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:13:57,109 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:13:57,110 - __main__ - INFO - [5fa11242113b] Response generated successfully
+2025-09-25 14:13:57,110 - __main__ - INFO - [5fa11242113b] Request completed successfully in 7.01s
+2025-09-25 14:13:57,110 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:13:57] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:13:59,639 - __main__ - INFO - [830b1ac2f1a3] Processing career guidance request
+2025-09-25 14:13:59,639 - __main__ - INFO - [830b1ac2f1a3] JSON parsed successfully
+2025-09-25 14:13:59,639 - __main__ - INFO - [830b1ac2f1a3] Raw query extracted: 59 chars
+2025-09-25 14:13:59,639 - __main__ - INFO - [830b1ac2f1a3] Query validated successfully: Career question 10 - what should I do to advance my career?...
+2025-09-25 14:13:59,639 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:06,847 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:06,869 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:06,869 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:06,870 - __main__ - INFO - [830b1ac2f1a3] Response generated successfully
+2025-09-25 14:14:06,870 - __main__ - INFO - [830b1ac2f1a3] Request completed successfully in 7.23s
+2025-09-25 14:14:06,870 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:06] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:14:09,404 - __main__ - INFO - [69d60ab8e55b] Processing career guidance request
+2025-09-25 14:14:09,405 - __main__ - INFO - [69d60ab8e55b] JSON parsed successfully
+2025-09-25 14:14:09,405 - __main__ - INFO - [69d60ab8e55b] Raw query extracted: 59 chars
+2025-09-25 14:14:09,405 - __main__ - INFO - [69d60ab8e55b] Query validated successfully: Career question 11 - what should I do to advance my career?...
+2025-09-25 14:14:09,405 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:15,843 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:15,843 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:15,843 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:15,844 - __main__ - INFO - [69d60ab8e55b] Response generated successfully
+2025-09-25 14:14:15,844 - __main__ - INFO - [69d60ab8e55b] Request completed successfully in 6.44s
+2025-09-25 14:14:15,844 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:15] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:14:18,394 - __main__ - INFO - [e12248173442] Processing career guidance request
+2025-09-25 14:14:18,394 - __main__ - INFO - [e12248173442] JSON parsed successfully
+2025-09-25 14:14:18,394 - __main__ - INFO - [e12248173442] Raw query extracted: 59 chars
+2025-09-25 14:14:18,395 - __main__ - INFO - [e12248173442] Query validated successfully: Career question 12 - what should I do to advance my career?...
+2025-09-25 14:14:18,395 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:24,543 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:24,553 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:24,553 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:24,554 - __main__ - INFO - [e12248173442] Response generated successfully
+2025-09-25 14:14:24,554 - __main__ - INFO - [e12248173442] Request completed successfully in 6.16s
+2025-09-25 14:14:24,554 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:24] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:14:27,068 - __main__ - INFO - [6068b9192260] Processing career guidance request
+2025-09-25 14:14:27,069 - __main__ - INFO - [6068b9192260] JSON parsed successfully
+2025-09-25 14:14:27,069 - __main__ - INFO - [6068b9192260] Raw query extracted: 59 chars
+2025-09-25 14:14:27,071 - __main__ - INFO - [6068b9192260] Query validated successfully: Career question 13 - what should I do to advance my career?...
+2025-09-25 14:14:27,071 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:33,863 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:33,864 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:33,864 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:33,864 - __main__ - INFO - [6068b9192260] Response generated successfully
+2025-09-25 14:14:33,865 - __main__ - INFO - [6068b9192260] Request completed successfully in 6.80s
+2025-09-25 14:14:33,865 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:33] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:14:36,428 - __main__ - INFO - [7afc8b24728c] Processing career guidance request
+2025-09-25 14:14:36,428 - __main__ - INFO - [7afc8b24728c] JSON parsed successfully
+2025-09-25 14:14:36,428 - __main__ - INFO - [7afc8b24728c] Raw query extracted: 59 chars
+2025-09-25 14:14:36,428 - __main__ - INFO - [7afc8b24728c] Query validated successfully: Career question 14 - what should I do to advance my career?...
+2025-09-25 14:14:36,428 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:43,934 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:43,949 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:43,949 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:43,949 - __main__ - INFO - [7afc8b24728c] Response generated successfully
+2025-09-25 14:14:43,950 - __main__ - INFO - [7afc8b24728c] Request completed successfully in 7.52s
+2025-09-25 14:14:43,950 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:43] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:14:46,473 - __main__ - INFO - [8de3e8f26ea4] Processing career guidance request
+2025-09-25 14:14:46,473 - __main__ - INFO - [8de3e8f26ea4] JSON parsed successfully
+2025-09-25 14:14:46,473 - __main__ - INFO - [8de3e8f26ea4] Raw query extracted: 59 chars
+2025-09-25 14:14:46,473 - __main__ - INFO - [8de3e8f26ea4] Query validated successfully: Career question 15 - what should I do to advance my career?...
+2025-09-25 14:14:46,473 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:14:52,730 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:14:52,744 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:14:52,744 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:14:52,744 - __main__ - INFO - [8de3e8f26ea4] Response generated successfully
+2025-09-25 14:14:52,745 - __main__ - INFO - [8de3e8f26ea4] Request completed successfully in 6.27s
+2025-09-25 14:14:52,745 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:14:52] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:15:55,422 - __main__ - INFO - [d55c9ec74557] Processing career guidance request
+2025-09-25 14:15:55,422 - __main__ - INFO - [d55c9ec74557] JSON parsed successfully
+2025-09-25 14:15:55,422 - __main__ - INFO - [d55c9ec74557] Raw query extracted: 53 chars
+2025-09-25 14:15:55,422 - __main__ - INFO - [d55c9ec74557] Query validated successfully: i am a full stack developer, what jobs do i apply to?...
+2025-09-25 14:15:55,422 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:16:03,412 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:16:03,454 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:16:03,454 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:16:03,454 - __main__ - INFO - [d55c9ec74557] Response generated successfully
+2025-09-25 14:16:03,455 - __main__ - INFO - [d55c9ec74557] Request completed successfully in 8.03s
+2025-09-25 14:16:03,455 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:16:03] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:16:18,463 - __main__ - INFO - Rate limiting initialized successfully (single worker mode)
+2025-09-25 14:16:18,464 - __main__ - INFO - Security headers initialized successfully
+2025-09-25 14:16:18,464 - __main__ - INFO - Initializing AI with key length: 39 chars
+2025-09-25 14:16:18,464 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 14:16:18,843 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 14:16:18,843 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:16:20,557 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:16:20,558 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:16:20,558 - __main__ - INFO - SUCCESS: Model gemini-1.5-flash is operational
+2025-09-25 14:16:20,558 - __main__ - INFO - AI Status: operational
+2025-09-25 14:16:20,559 - __main__ - INFO - Rate limiting applied to all endpoints
+2025-09-25 14:16:20,559 - __main__ - INFO - Completely debugged Career Guidance AI application initialized
+2025-09-25 14:16:20,559 - __main__ - INFO - ALL PREVIOUS ISSUES RESOLVED
+2025-09-25 14:16:20,568 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 14:16:20,568 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 14:16:20,569 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 14:16:21,369 - __main__ - INFO - Rate limiting initialized successfully (single worker mode)
+2025-09-25 14:16:21,369 - __main__ - INFO - Security headers initialized successfully
+2025-09-25 14:16:21,369 - __main__ - INFO - Initializing AI with key length: 39 chars
+2025-09-25 14:16:21,369 - google_genai._api_client - WARNING - Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2025-09-25 14:16:21,741 - __main__ - INFO - Testing model: gemini-1.5-flash
+2025-09-25 14:16:21,741 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:16:23,452 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:16:23,453 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:16:23,453 - __main__ - INFO - SUCCESS: Model gemini-1.5-flash is operational
+2025-09-25 14:16:23,453 - __main__ - INFO - AI Status: operational
+2025-09-25 14:16:23,454 - __main__ - INFO - Rate limiting applied to all endpoints
+2025-09-25 14:16:23,454 - __main__ - INFO - Completely debugged Career Guidance AI application initialized
+2025-09-25 14:16:23,454 - __main__ - INFO - ALL PREVIOUS ISSUES RESOLVED
+2025-09-25 14:16:23,459 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 14:16:23,461 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 14:16:34,295 - __main__ - INFO - [755611b913e5] Processing career guidance request
+2025-09-25 14:16:34,295 - __main__ - INFO - [755611b913e5] JSON parsed successfully
+2025-09-25 14:16:34,295 - __main__ - INFO - [755611b913e5] Raw query extracted: 34 chars
+2025-09-25 14:16:34,304 - __main__ - INFO - [755611b913e5] Query validated successfully: how to become a backend developer?...
+2025-09-25 14:16:34,304 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-25 14:16:41,554 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-09-25 14:16:41,555 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-25 14:16:41,555 - __main__ - INFO - AI response generated successfully
+2025-09-25 14:16:41,556 - __main__ - INFO - [755611b913e5] Response generated successfully
+2025-09-25 14:16:41,556 - __main__ - INFO - [755611b913e5] Request completed successfully in 7.26s
+2025-09-25 14:16:41,557 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:16:41] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 14:17:11,599 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 14:17:11] "GET /api/v1/status HTTP/1.1" 200 -

@@ -1,0 +1,63 @@
+2025-09-25 18:18:08,567 - INFO - ✅ File logging initialized
+2025-09-25 18:18:08,567 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 18:18:08,568 - INFO - ✅ CORS configured
+2025-09-25 18:18:08,568 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 18:18:08,568 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:18:08,958 - INFO - ✅ Client initialized with new key
+2025-09-25 18:18:10,964 - INFO - ✅ Simplified schema test PASSED
+2025-09-25 18:18:10,965 - INFO - ✅ Schema-fixed API ready
+2025-09-25 18:18:11,695 - INFO - ✅ File logging initialized
+2025-09-25 18:18:11,695 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 18:18:11,696 - INFO - ✅ CORS configured
+2025-09-25 18:18:11,696 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 18:18:11,696 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:18:12,074 - INFO - ✅ Client initialized with new key
+2025-09-25 18:18:13,939 - INFO - ✅ Simplified schema test PASSED
+2025-09-25 18:18:13,940 - INFO - ✅ Schema-fixed API ready
+2025-09-25 18:18:26,257 - INFO - [e051c1a0a6a71619] 🚀 Processing with FIXED schema
+2025-09-25 18:18:26,257 - INFO - [e051c1a0a6a71619] Query: 'how do i become a java developer...'
+2025-09-25 18:18:26,257 - INFO - [e051c1a0a6a71619] 🤖 Generating with SIMPLIFIED schema...
+2025-09-25 18:18:40,301 - INFO - [e051c1a0a6a71619] ✅ Simplified schema generation SUCCESS
+2025-09-25 18:18:40,301 - INFO - [e051c1a0a6a71619] ✅ SUCCESS with simplified schema
+2025-09-25 18:19:19,586 - INFO - [7d8f7331dac06a8a] 🚀 Processing with FIXED schema
+2025-09-25 18:19:19,587 - INFO - [7d8f7331dac06a8a] Query: 'how do i become a react developer...'
+2025-09-25 18:19:19,587 - INFO - [7d8f7331dac06a8a] 🤖 Generating with SIMPLIFIED schema...
+2025-09-25 18:19:34,007 - INFO - [7d8f7331dac06a8a] ✅ Simplified schema generation SUCCESS
+2025-09-25 18:19:34,007 - INFO - [7d8f7331dac06a8a] ✅ SUCCESS with simplified schema
+2025-09-25 18:39:31,960 - INFO - ✅ File logging initialized
+2025-09-25 18:39:31,960 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 18:39:31,961 - INFO - ✅ CORS configured
+2025-09-25 18:39:31,961 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 18:39:31,961 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:39:32,338 - INFO - ✅ Client initialized with new key
+2025-09-25 18:39:34,208 - INFO - ✅ Simplified schema test PASSED
+2025-09-25 18:39:34,209 - INFO - ✅ Schema-fixed API ready
+2025-09-25 18:39:34,949 - INFO - ✅ File logging initialized
+2025-09-25 18:39:34,949 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 18:39:34,950 - INFO - ✅ CORS configured
+2025-09-25 18:39:34,950 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 18:39:34,950 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:39:35,325 - INFO - ✅ Client initialized with new key
+2025-09-25 18:39:37,209 - INFO - ✅ Simplified schema test PASSED
+2025-09-25 18:39:37,210 - INFO - ✅ Schema-fixed API ready
+2025-09-25 18:44:53,813 - INFO - [57ac2ba83f62d991] 🚀 Processing with FIXED schema
+2025-09-25 18:44:53,813 - INFO - [57ac2ba83f62d991] Query: 'how do i become a python backend developer...'
+2025-09-25 18:44:53,813 - INFO - [57ac2ba83f62d991] 🤖 Generating with SIMPLIFIED schema...
+2025-09-25 18:45:06,341 - INFO - [57ac2ba83f62d991] ✅ Simplified schema generation SUCCESS
+2025-09-25 18:45:06,341 - INFO - [57ac2ba83f62d991] ✅ SUCCESS with simplified schema
+2025-09-25 21:37:12,586 - INFO - ✅ File logging initialized
+2025-09-25 21:37:12,587 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 21:37:12,587 - INFO - ✅ CORS configured
+2025-09-25 21:37:12,587 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 21:37:12,588 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 21:37:13,017 - INFO - ✅ Client initialized with new key
+2025-09-25 21:37:13,438 - ERROR - AI init failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50\nPlease retry in 49.660618621s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-flash'}, 'quotaValue': '50'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}
+2025-09-25 21:37:13,439 - INFO - ✅ Schema-fixed API ready
+2025-09-25 21:37:14,205 - INFO - ✅ File logging initialized
+2025-09-25 21:37:14,205 - INFO - 🚀 Starting AI Career API v5.3 with FIXED SCHEMA
+2025-09-25 21:37:14,206 - INFO - ✅ CORS configured
+2025-09-25 21:37:14,206 - INFO - 🤖 Initializing AI with SIMPLIFIED SCHEMA...
+2025-09-25 21:37:14,206 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 21:37:14,585 - INFO - ✅ Client initialized with new key
+2025-09-25 21:37:16,098 - ERROR - AI init failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50\nPlease retry in 47.019983647s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-flash'}, 'quotaValue': '50'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}
+2025-09-25 21:37:16,099 - INFO - ✅ Schema-fixed API ready

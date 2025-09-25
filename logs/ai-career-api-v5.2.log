@@ -1,0 +1,44 @@
+2025-09-25 18:07:23,671 - ai_career_guidance_v5.2 - INFO - ✅ File logging initialized
+2025-09-25 18:07:23,671 - ai_career_guidance_v5.2 - INFO - 🚀 Initializing AI Career Guidance API v5.2 with NEW API KEY
+2025-09-25 18:07:23,672 - ai_career_guidance_v5.2 - INFO - ✅ Flask app configured - Debug: True
+2025-09-25 18:07:23,672 - ai_career_guidance_v5.2 - INFO - ✅ CORS configured successfully
+2025-09-25 18:07:23,672 - ai_career_guidance_v5.2 - INFO - 🤖 Initializing AI system with NEW API KEY...
+2025-09-25 18:07:23,672 - ai_career_guidance_v5.2 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:07:23,672 - ai_career_guidance_v5.2 - INFO - 🆕 API Key Updated: September 25, 2025
+2025-09-25 18:07:24,046 - ai_career_guidance_v5.2 - INFO - ✅ GenAI client initialized with NEW API KEY
+2025-09-25 18:07:24,898 - ai_career_guidance_v5.2 - INFO - ✅ Basic AI test with NEW KEY passed: 'NEW API KEY working perfectly
+...'
+2025-09-25 18:07:26,716 - ai_career_guidance_v5.2 - INFO - ✅ Structured output test with NEW KEY passed
+2025-09-25 18:07:26,716 - ai_career_guidance_v5.2 - INFO -    JSON response: {'test_message': 'API key is working', 'api_key_status': 'active', 'timestamp': '2024-07-30T12:00:00Z'}
+2025-09-25 18:07:26,716 - ai_career_guidance_v5.2 - INFO - 🤖 AI System Status with NEW KEY: operational
+2025-09-25 18:07:26,717 - ai_career_guidance_v5.2 - INFO - ✅ AI-Powered Career Guidance API v5.2 with NEW API KEY initialization complete
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - ✅ File logging initialized
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - 🚀 Initializing AI Career Guidance API v5.2 with NEW API KEY
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - ✅ Flask app configured - Debug: True
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - ✅ CORS configured successfully
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - 🤖 Initializing AI system with NEW API KEY...
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - 🔑 Using NEW API Key: AIzaSyDQizlm...qMP8
+2025-09-25 18:07:27,453 - ai_career_guidance_v5.2 - INFO - 🆕 API Key Updated: September 25, 2025
+2025-09-25 18:07:27,861 - ai_career_guidance_v5.2 - INFO - ✅ GenAI client initialized with NEW API KEY
+2025-09-25 18:07:29,585 - ai_career_guidance_v5.2 - INFO - ✅ Basic AI test with NEW KEY passed: 'NEW API KEY working perfectly
+...'
+2025-09-25 18:07:30,527 - ai_career_guidance_v5.2 - INFO - ✅ Structured output test with NEW KEY passed
+2025-09-25 18:07:30,527 - ai_career_guidance_v5.2 - INFO -    JSON response: {'test_message': 'API key is working', 'api_key_status': 'active', 'timestamp': '2024-07-30T12:00:00Z'}
+2025-09-25 18:07:30,527 - ai_career_guidance_v5.2 - INFO - 🤖 AI System Status with NEW KEY: operational
+2025-09-25 18:07:30,528 - ai_career_guidance_v5.2 - INFO - ✅ AI-Powered Career Guidance API v5.2 with NEW API KEY initialization complete
+2025-09-25 18:07:56,866 - ai_career_guidance_v5.2 - INFO - [83a4de064081b40d] 🚀 Processing AI career guidance request with NEW KEY
+2025-09-25 18:07:56,867 - ai_career_guidance_v5.2 - INFO - [83a4de064081b40d] ✅ Query validated: 'how do i become a java developer...'
+2025-09-25 18:07:56,867 - ai_career_guidance_v5.2 - INFO - [83a4de064081b40d] 🤖 Starting AI generation with NEW KEY...
+2025-09-25 18:07:56,867 - ai_career_guidance_v5.2 - INFO - [83a4de064081b40d] 🤖 Generating AI career guidance with NEW API KEY...
+2025-09-25 18:08:00,034 - ai_career_guidance_v5.2 - ERROR - [83a4de064081b40d] ❌ AI generation with NEW KEY failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}
+2025-09-25 18:08:00,034 - ai_career_guidance_v5.2 - ERROR - [83a4de064081b40d] ❌ AI generation with NEW KEY failed: AI career generation with new key failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}
+2025-09-25 18:09:30,463 - ai_career_guidance_v5.2 - INFO - [531758e70f1fd78e] 🚀 Processing AI career guidance request with NEW KEY
+2025-09-25 18:09:30,463 - ai_career_guidance_v5.2 - INFO - [531758e70f1fd78e] ✅ Query validated: 'how do i become a java developer...'
+2025-09-25 18:09:30,464 - ai_career_guidance_v5.2 - INFO - [531758e70f1fd78e] 🤖 Starting AI generation with NEW KEY...
+2025-09-25 18:09:30,464 - ai_career_guidance_v5.2 - INFO - [531758e70f1fd78e] 🤖 Generating AI career guidance with NEW API KEY...
+2025-09-25 18:09:30,990 - ai_career_guidance_v5.2 - ERROR - [531758e70f1fd78e] ❌ AI generation with NEW KEY failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}
+2025-09-25 18:09:30,990 - ai_career_guidance_v5.2 - ERROR - [531758e70f1fd78e] ❌ AI generation with NEW KEY failed: AI career generation with new key failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}
+2025-09-25 18:10:30,429 - ai_career_guidance_v5.2 - INFO - [demo_f58dd8b7] 🎯 Starting live AI demo with NEW KEY
+2025-09-25 18:10:30,430 - ai_career_guidance_v5.2 - INFO - [demo_f58dd8b7] 🤖 Generating AI career guidance with NEW API KEY...
+2025-09-25 18:10:32,108 - ai_career_guidance_v5.2 - ERROR - [demo_f58dd8b7] ❌ AI generation with NEW KEY failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}
+2025-09-25 18:10:32,108 - ai_career_guidance_v5.2 - ERROR - [demo_f58dd8b7] Demo generation with NEW KEY failed: AI career generation with new key failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The specified schema produces a constraint that has too many states for serving.  Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)', 'status': 'INVALID_ARGUMENT'}}

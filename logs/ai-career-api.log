@@ -1,0 +1,26 @@
+2025-09-25 17:47:07,274 - ai_career_guidance - INFO - ✅ File logging initialized
+2025-09-25 17:47:07,275 - ai_career_guidance - INFO - 🚀 Initializing TESTED AI Career Guidance API v5.1
+2025-09-25 17:47:07,276 - ai_career_guidance - INFO - ✅ Flask app configured - Debug: True
+2025-09-25 17:47:07,276 - ai_career_guidance - INFO - ✅ CORS configured successfully
+2025-09-25 17:47:07,276 - ai_career_guidance - INFO - 🤖 Initializing and testing AI system...
+2025-09-25 17:47:07,276 - ai_career_guidance - INFO - 🔑 Using API Key: AIzaSyAeOS5X...VITM
+2025-09-25 17:47:07,650 - ai_career_guidance - INFO - ✅ GenAI client initialized
+2025-09-25 17:47:15,818 - ai_career_guidance - INFO - ✅ Basic AI test passed: 'AI system operational
+...'
+2025-09-25 17:47:26,420 - ai_career_guidance - INFO - ✅ Structured output test passed
+2025-09-25 17:47:26,420 - ai_career_guidance - INFO -    JSON response: {'test_message': 'Structured output is working', 'status': 'success', 'timestamp': '2024-07-30T12:00:00Z'}
+2025-09-25 17:47:26,420 - ai_career_guidance - INFO - 🤖 AI System Status: operational
+2025-09-25 17:47:26,421 - ai_career_guidance - INFO - ✅ AI-Powered Career Guidance API v5.1 initialization complete
+2025-09-25 17:47:27,215 - ai_career_guidance - INFO - ✅ File logging initialized
+2025-09-25 17:47:27,215 - ai_career_guidance - INFO - 🚀 Initializing TESTED AI Career Guidance API v5.1
+2025-09-25 17:47:27,215 - ai_career_guidance - INFO - ✅ Flask app configured - Debug: True
+2025-09-25 17:47:27,216 - ai_career_guidance - INFO - ✅ CORS configured successfully
+2025-09-25 17:47:27,216 - ai_career_guidance - INFO - 🤖 Initializing and testing AI system...
+2025-09-25 17:47:27,216 - ai_career_guidance - INFO - 🔑 Using API Key: AIzaSyAeOS5X...VITM
+2025-09-25 17:47:27,602 - ai_career_guidance - INFO - ✅ GenAI client initialized
+2025-09-25 17:47:29,083 - ai_career_guidance - ERROR - ❌ AI system initialization failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50\nPlease retry in 33.885794783s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-flash'}, 'quotaValue': '50'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+2025-09-25 17:47:29,083 - ai_career_guidance - INFO - 🤖 AI System Status: failed
+2025-09-25 17:47:29,087 - ai_career_guidance - INFO - ✅ AI-Powered Career Guidance API v5.1 initialization complete
+2025-09-25 17:50:00,751 - ai_career_guidance - INFO - [395c1b09717b9990] 🚀 Processing AI career guidance request
+2025-09-25 17:50:00,751 - ai_career_guidance - INFO - [395c1b09717b9990] ✅ Query validated: 'how do i become a java developer...'
+2025-09-25 17:50:00,751 - ai_career_guidance - ERROR - [395c1b09717b9990] ❌ AI system not operational

@@ -1,0 +1,509 @@
+[15:03:05.406] [INFO]: Enterprise-grade testing framework initialized
+[15:03:05.407] [INFO]: ==========================================================================================
+[15:03:05.407] [INFO]: 🚀 ENTERPRISE-GRADE COMPREHENSIVE TEST SUITE
+[15:03:05.407] [INFO]: ==========================================================================================
+[15:03:05.407] [INFO]: Target API: http://localhost:5000
+[15:03:05.407] [INFO]: Test Mode: Enterprise Comprehensive
+[15:03:05.408] [INFO]: Output Directory: test_reports
+[15:03:05.408] [INFO]: Parallel Testing: Enabled
+[15:03:05.408] [INFO]: 
+📡 PHASE 1: CONNECTIVITY & INFRASTRUCTURE
+[15:03:05.408] [INFO]: 
+🔍 COMPREHENSIVE SERVER CONNECTIVITY TESTING
+[15:03:05.408] [INFO]: ======================================================================
+[15:03:07.450] [✗ FAIL]: ✗ TCP connection failed to localhost:5000 (error 10061)
+[15:03:11.484] [✗ FAIL]: ✗ HTTP connection error
+[15:03:11.485] [INFO]: ℹ SSL test skipped (HTTP endpoint)
+[15:03:13.498] [⚠ WARN]: 
+⏹️  Test suite interrupted by user
+[15:03:13.498] [INFO]: 
+📊 GENERATING COMPREHENSIVE TEST REPORT
+[15:03:13.498] [INFO]: ======================================================================
+[15:03:13.499] [INFO]: 
+==========================================================================================
+[15:03:13.499] [🎉 SUCCESS]: 🏆 ENTERPRISE-GRADE COMPREHENSIVE TEST REPORT
+[15:03:13.499] [INFO]: ==========================================================================================
+[15:03:13.499] [INFO]: 
+📊 EXECUTIVE SUMMARY:
+[15:03:13.499] [INFO]:    Total Tests Executed: 3
+[15:03:13.500] [⚠ WARN]:    Tests Passed: 1
+[15:03:13.500] [✗ FAIL]:    Tests Failed: 2
+[15:03:13.500] [✗ FAIL]:    Overall Success Rate: 33.3%
+[15:03:13.500] [INFO]: 
+📋 CATEGORY BREAKDOWN:
+[15:03:13.500] [✗ FAIL]:    Connectivity: 1/3 (33.3%)
+[15:03:13.500] [INFO]: 
+🎯 OVERALL SYSTEM GRADE:
+[15:03:13.500] [✗ FAIL]:    System Grade: C or Below
+[15:03:13.500] [✗ FAIL]:    Assessment: NEEDS MAJOR IMPROVEMENT
+[15:03:13.500] [INFO]: 
+📋 TOP RECOMMENDATIONS:
+[15:03:13.501] [⚠ WARN]:    • Address failed test cases for improved reliability
+[15:03:13.501] [INFO]: ==========================================================================================
+[15:03:13.502] [INFO]: ✓ JSON report: test_reports\comprehensive_test_report.json
+[15:03:13.502] [INFO]: ✓ CSV report: test_reports\test_results.csv
+[15:03:13.503] [INFO]: ✓ HTML report: test_reports\test_report.html
+[15:03:13.503] [🎉 SUCCESS]: 
+📁 Reports saved to: test_reports/
+[15:03:59.428] [INFO]: Enterprise-grade testing framework initialized
+[15:03:59.428] [INFO]: ==========================================================================================
+[15:03:59.428] [INFO]: 🚀 ENTERPRISE-GRADE COMPREHENSIVE TEST SUITE
+[15:03:59.429] [INFO]: ==========================================================================================
+[15:03:59.429] [INFO]: Target API: http://localhost:5000
+[15:03:59.429] [INFO]: Test Mode: Enterprise Comprehensive
+[15:03:59.429] [INFO]: Output Directory: test_reports
+[15:03:59.430] [INFO]: Parallel Testing: Enabled
+[15:03:59.430] [INFO]: 
+📡 PHASE 1: CONNECTIVITY & INFRASTRUCTURE
+[15:03:59.430] [INFO]: 
+🔍 COMPREHENSIVE SERVER CONNECTIVITY TESTING
+[15:03:59.431] [INFO]: ======================================================================
+[15:04:01.460] [✗ FAIL]: ✗ TCP connection failed to localhost:5000 (error 10061)
+[15:04:25.860] [INFO]: Enterprise-grade testing framework initialized
+[15:04:25.861] [INFO]: ==========================================================================================
+[15:04:25.861] [INFO]: 🚀 ENTERPRISE-GRADE COMPREHENSIVE TEST SUITE
+[15:04:25.861] [INFO]: ==========================================================================================
+[15:04:25.862] [INFO]: Target API: http://localhost:5000
+[15:04:25.862] [INFO]: Test Mode: Enterprise Comprehensive
+[15:04:25.862] [INFO]: Output Directory: test_reports
+[15:04:25.862] [INFO]: Parallel Testing: Enabled
+[15:04:25.863] [INFO]: 
+📡 PHASE 1: CONNECTIVITY & INFRASTRUCTURE
+[15:04:25.863] [INFO]: 
+🔍 COMPREHENSIVE SERVER CONNECTIVITY TESTING
+[15:04:25.863] [INFO]: ======================================================================
+[15:04:25.866] [✓ PASS]: ✓ TCP connection to localhost:5000 successful
+[15:04:27.900] [✓ PASS]: ✓ HTTP response: 200 OK
+[15:04:27.900] [INFO]: ℹ SSL test skipped (HTTP endpoint)
+[15:04:29.945] [✓ PASS]: ✓ Response headers: 3/3 standard headers
+[15:04:31.977] [INFO]: ℹ Service: Enhanced Career Guidance AI - Multiple Pathways (A+ Security)
+[15:04:31.979] [INFO]: ℹ Version: v2.2.0-all-issues-fixed
+[15:04:31.979] [🎉 SUCCESS]: ✅ Connectivity tests: 100.0% success rate
+[15:04:31.979] [🔒 SEC]: 
+🔒 PHASE 2: SECURITY ANALYSIS
+[15:04:31.980] [🔒 SEC]: 
+🔒 COMPREHENSIVE SECURITY ANALYSIS
+[15:04:31.980] [🔒 SEC]: ======================================================================
+[15:04:31.981] [🔒 SEC]: 
+🔍 Testing: HTTP Security Headers
+[15:04:34.008] [✓ PASS]:   Result: 80/100 - PASS
+[15:04:34.009] [🔒 SEC]: 
+🔍 Testing: Input Validation & Sanitization
+[15:05:31.643] [✓ PASS]:   Result: 96/100 - PASS
+[15:05:31.645] [🔒 SEC]: 
+🔍 Testing: Authentication & Authorization
+[15:05:39.816] [✓ PASS]:   Result: 100/100 - PASS
+[15:05:39.817] [🔒 SEC]: 
+🔍 Testing: SQL Injection Protection
+[15:06:02.293] [✗ FAIL]:   Result: 45/100 - FAIL
+[15:06:02.294] [🔒 SEC]: 
+🔍 Testing: XSS Protection
+[15:06:28.800] [✓ PASS]:   Result: 100/100 - PASS
+[15:06:28.802] [🔒 SEC]: 
+🔍 Testing: CSRF Protection
+[15:06:30.844] [✓ PASS]:   Result: 90/100 - PASS
+[15:06:30.845] [🔒 SEC]: 
+🔍 Testing: Rate Limiting & DoS Protection
+[15:06:30.845] [🔒 SEC]:   Testing basic rate limiting...
+[15:07:26.759] [🔒 SEC]:   Testing concurrent request handling...
+[15:07:28.813] [✗ FAIL]:   Result: 20/100 - FAIL
+[15:07:28.813] [🔒 SEC]: 
+🔍 Testing: Information Disclosure
+[15:07:34.954] [✓ PASS]:   Result: 90/100 - PASS
+[15:07:34.955] [🔒 SEC]: 
+🔍 Testing: HTTP Methods Security
+[15:07:51.352] [✗ FAIL]:   Result: 40/100 - FAIL
+[15:07:51.352] [🔒 SEC]: 
+🔍 Testing: File Upload Security
+[15:07:59.442] [✓ PASS]:   Result: 100/100 - PASS
+[15:07:59.443] [🔒 SEC]: 
+🏆 OVERALL SECURITY GRADE: B (GOOD)
+[15:07:59.444] [🔒 SEC]: 📊 Security Score: 76.1/100
+[15:07:59.444] [INFO]: 
+🚀 PHASE 3: FUNCTIONALITY TESTING
+[15:07:59.444] [INFO]: 
+🚀 COMPREHENSIVE FUNCTIONALITY TESTING
+[15:07:59.445] [INFO]: ======================================================================
+[15:07:59.445] [INFO]: 
+🔍 Testing: Health Endpoint
+[15:08:01.460] [✓ PASS]:   Result: 95.0/100 (2.02s) - PASS
+[15:08:01.462] [INFO]: 
+🔍 Testing: Status Endpoint
+[15:08:03.513] [⚠ WARN]:   Result: 66.66666666666666/100 (2.04s) - WARN
+[15:08:03.520] [INFO]: 
+🔍 Testing: Examples Endpoint
+[15:08:05.552] [✓ PASS]:   Result: 100/100 (2.03s) - PASS
+[15:08:05.554] [INFO]: 
+🔍 Testing: Career Guidance - Basic
+[15:08:20.731] [✗ FAIL]:   Result: 30/100 (2.03s) - FAIL
+[15:08:20.733] [INFO]: 
+🔍 Testing: Career Guidance - Advanced
+[15:08:35.843] [✗ FAIL]:   Result: 53/100 (2.04s) - FAIL
+[15:08:35.844] [INFO]: 
+🔍 Testing: Career Guidance - Edge Cases
+[15:08:58.728] [✓ PASS]:   Result: 80/100 (2.04s) - PASS
+[15:08:58.728] [INFO]: 
+🔍 Testing: Response Structure Validation
+[15:09:07.870] [✓ PASS]:   Result: 100/100 (2.05s) - PASS
+[15:09:07.871] [INFO]: 
+🔍 Testing: Content Quality Analysis
+[15:09:09.932] [⚠ WARN]:   Result: 75/100 (2.06s) - WARN
+[15:09:09.934] [INFO]: 
+🏆 OVERALL FUNCTIONALITY SCORE: 75.0/100
+[15:09:09.935] [⚡ PERF]: 
+⚡ PHASE 4: PERFORMANCE TESTING
+[15:09:09.935] [⚡ PERF]: 
+⚡ COMPREHENSIVE PERFORMANCE TESTING
+[15:09:09.936] [⚡ PERF]: ======================================================================
+[15:09:09.936] [⚡ PERF]: 
+🔍 Testing: Response Time Analysis
+[15:09:55.444] [✓ PASS]:   Result: 100/100 - EXCELLENT
+[15:09:55.445] [⚡ PERF]: 
+🔍 Testing: Concurrent Users Simulation
+[15:09:55.445] [⚡ PERF]:   Simulating 10 concurrent users
+[15:09:57.501] [✓ PASS]:   Result: 100/100 - EXCELLENT
+[15:09:57.502] [⚡ PERF]: 
+🔍 Testing: Load Testing
+[15:09:57.502] [⚡ PERF]:   Executing 20 sequential requests
+[15:10:48.257] [✓ PASS]:   Result: 100/100 - EXCELLENT
+[15:10:48.258] [⚡ PERF]: 
+🔍 Testing: Memory Usage Analysis
+[15:11:00.372] [✓ PASS]:   Result: 85/100 - GOOD
+[15:11:00.373] [⚡ PERF]: 
+🔍 Testing: Large Payload Handling
+[15:11:02.394] [✓ PASS]:   Result: 75/100 - GOOD
+[15:11:02.395] [INFO]: 
+⏱️  TOTAL TEST DURATION: 0:06:36.532443
+[15:11:02.397] [INFO]: 
+📊 PHASE 5: REPORT GENERATION
+[15:11:02.397] [INFO]: 
+📊 GENERATING COMPREHENSIVE TEST REPORT
+[15:11:02.398] [INFO]: ======================================================================
+[15:11:02.398] [INFO]: 
+==========================================================================================
+[15:11:02.399] [🎉 SUCCESS]: 🏆 ENTERPRISE-GRADE COMPREHENSIVE TEST REPORT
+[15:11:02.400] [INFO]: ==========================================================================================
+[15:11:02.400] [INFO]: 
+📊 EXECUTIVE SUMMARY:
+[15:11:02.401] [INFO]:    Total Tests Executed: 5
+[15:11:02.401] [✓ PASS]:    Tests Passed: 5
+[15:11:02.402] [INFO]:    Tests Failed: 0
+[15:11:02.402] [✓ PASS]:    Overall Success Rate: 100.0%
+[15:11:02.402] [INFO]: 
+📋 CATEGORY BREAKDOWN:
+[15:11:02.403] [✓ PASS]:    Connectivity: 5/5 (100.0%)
+[15:11:02.403] [⚡ PERF]: 
+⚡ PERFORMANCE SUMMARY:
+[15:11:02.404] [✓ PASS]:    Average Response Time: 2.04s
+[15:11:02.404] [INFO]:    Fastest Response: 2.02s
+[15:11:02.404] [INFO]:    Slowest Response: 2.06s
+[15:11:02.405] [🔒 SEC]: 
+🔒 SECURITY SUMMARY:
+[15:11:02.405] [INFO]:    Security Tests Conducted: 7
+[15:11:02.405] [✗ FAIL]:    Total Issues Found: 12
+[15:11:02.406] [✗ FAIL]:    Critical Issues: 3
+[15:11:02.406] [INFO]: 
+🎯 OVERALL SYSTEM GRADE:
+[15:11:02.407] [✓ PASS]:    System Grade: B+
+[15:11:02.407] [✓ PASS]:    Assessment: VERY GOOD - Minor Issues
+[15:11:02.407] [INFO]: 
+📋 TOP RECOMMENDATIONS:
+[15:11:02.407] [✗ FAIL]:    • URGENT: Address critical security vulnerabilities
+[15:11:02.408] [INFO]: ==========================================================================================
+[15:11:02.408] [INFO]: ✓ JSON report: test_reports\comprehensive_test_report.json
+[15:11:02.409] [INFO]: ✓ CSV report: test_reports\test_results.csv
+[15:11:02.409] [INFO]: ✓ HTML report: test_reports\test_report.html
+[15:11:02.409] [🎉 SUCCESS]: 
+📁 Reports saved to: test_reports/
+[15:11:02.410] [🎉 SUCCESS]: 
+🎉 ENTERPRISE TEST SUITE COMPLETED - OUTSTANDING RESULTS!
+[15:11:02.410] [INFO]: Final Success Rate: 100.0% (5/5)
+[15:11:02.410] [INFO]: Detailed reports available in: test_reports/
+[15:11:02.410] [INFO]: 
+📊 GENERATING COMPREHENSIVE TEST REPORT
+[15:11:02.411] [INFO]: ======================================================================
+[15:11:02.411] [INFO]: 
+==========================================================================================
+[15:11:02.411] [🎉 SUCCESS]: 🏆 ENTERPRISE-GRADE COMPREHENSIVE TEST REPORT
+[15:11:02.411] [INFO]: ==========================================================================================
+[15:11:02.411] [INFO]: 
+📊 EXECUTIVE SUMMARY:
+[15:11:02.412] [INFO]:    Total Tests Executed: 5
+[15:11:02.412] [✓ PASS]:    Tests Passed: 5
+[15:11:02.412] [INFO]:    Tests Failed: 0
+[15:11:02.412] [✓ PASS]:    Overall Success Rate: 100.0%
+[15:11:02.412] [INFO]: 
+📋 CATEGORY BREAKDOWN:
+[15:11:02.413] [✓ PASS]:    Connectivity: 5/5 (100.0%)
+[15:11:02.413] [⚡ PERF]: 
+⚡ PERFORMANCE SUMMARY:
+[15:11:02.413] [✓ PASS]:    Average Response Time: 2.04s
+[15:11:02.413] [INFO]:    Fastest Response: 2.02s
+[15:11:02.414] [INFO]:    Slowest Response: 2.06s
+[15:11:02.414] [🔒 SEC]: 
+🔒 SECURITY SUMMARY:
+[15:11:02.414] [INFO]:    Security Tests Conducted: 7
+[15:11:02.414] [✗ FAIL]:    Total Issues Found: 12
+[15:11:02.415] [✗ FAIL]:    Critical Issues: 3
+[15:11:02.415] [INFO]: 
+🎯 OVERALL SYSTEM GRADE:
+[15:11:02.415] [✓ PASS]:    System Grade: B+
+[15:11:02.415] [✓ PASS]:    Assessment: VERY GOOD - Minor Issues
+[15:11:02.415] [INFO]: 
+📋 TOP RECOMMENDATIONS:
+[15:11:02.416] [✗ FAIL]:    • URGENT: Address critical security vulnerabilities
+[15:11:02.416] [INFO]: ==========================================================================================
+[15:11:02.416] [INFO]: ✓ JSON report: test_reports\comprehensive_test_report.json
+[15:11:02.417] [INFO]: ✓ CSV report: test_reports\test_results.csv
+[15:11:02.417] [INFO]: ✓ HTML report: test_reports\test_report.html
+[15:11:02.417] [🎉 SUCCESS]: 
+📁 Reports saved to: test_reports/
+[15:31:18.631] [INFO]: Enterprise-grade testing framework initialized
+[15:31:18.632] [INFO]: ==========================================================================================
+[15:31:18.632] [INFO]: 🚀 ENTERPRISE-GRADE COMPREHENSIVE TEST SUITE
+[15:31:18.632] [INFO]: ==========================================================================================
+[15:31:18.633] [INFO]: Target API: http://localhost:5000
+[15:31:18.633] [INFO]: Test Mode: Enterprise Comprehensive
+[15:31:18.633] [INFO]: Output Directory: test_reports
+[15:31:18.634] [INFO]: Parallel Testing: Enabled
+[15:31:18.634] [INFO]: 
+📡 PHASE 1: CONNECTIVITY & INFRASTRUCTURE
+[15:31:18.634] [INFO]: 
+🔍 COMPREHENSIVE SERVER CONNECTIVITY TESTING
+[15:31:18.635] [INFO]: ======================================================================
+[15:31:18.638] [✓ PASS]: ✓ TCP connection to localhost:5000 successful
+[15:31:20.655] [✓ PASS]: ✓ HTTP response: 200 OK
+[15:31:20.656] [INFO]: ℹ SSL test skipped (HTTP endpoint)
+[15:31:22.700] [✓ PASS]: ✓ Response headers: 3/3 standard headers
+[15:31:24.774] [INFO]: ℹ Service: Enhanced Career Guidance AI - All Issues Fixed
+[15:31:24.775] [INFO]: ℹ Version: v2.3.0-gemini-api-fixed
+[15:31:24.775] [🎉 SUCCESS]: ✅ Connectivity tests: 100.0% success rate
+[15:31:24.776] [🔒 SEC]: 
+🔒 PHASE 2: SECURITY ANALYSIS
+[15:31:24.776] [🔒 SEC]: 
+🔒 COMPREHENSIVE SECURITY ANALYSIS
+[15:31:24.776] [🔒 SEC]: ======================================================================
+[15:31:24.777] [🔒 SEC]: 
+🔍 Testing: HTTP Security Headers
+[15:31:26.829] [✓ PASS]:   Result: 80/100 - PASS
+[15:31:26.832] [🔒 SEC]: 
+🔍 Testing: Input Validation & Sanitization
+[15:32:24.815] [✓ PASS]:   Result: 88/100 - PASS
+[15:32:24.816] [🔒 SEC]: 
+🔍 Testing: Authentication & Authorization
+[15:32:33.014] [✓ PASS]:   Result: 100/100 - PASS
+[15:32:33.016] [🔒 SEC]: 
+🔍 Testing: SQL Injection Protection
+[15:32:55.943] [✗ FAIL]:   Result: 36/100 - FAIL
+[15:32:55.943] [🔒 SEC]: 
+🔍 Testing: XSS Protection
+[15:33:22.638] [✓ PASS]:   Result: 100/100 - PASS
+[15:33:22.639] [🔒 SEC]: 
+🔍 Testing: CSRF Protection
+[15:33:24.681] [✓ PASS]:   Result: 90/100 - PASS
+[15:33:24.682] [🔒 SEC]: 
+🔍 Testing: Rate Limiting & DoS Protection
+[15:33:24.682] [🔒 SEC]:   Testing basic rate limiting...
+[15:34:20.968] [🔒 SEC]:   Testing concurrent request handling...
+[15:34:23.048] [✗ FAIL]:   Result: 20/100 - FAIL
+[15:34:23.049] [🔒 SEC]: 
+🔍 Testing: Information Disclosure
+[15:34:29.908] [✓ PASS]:   Result: 90/100 - PASS
+[15:34:29.910] [🔒 SEC]: 
+🔍 Testing: HTTP Methods Security
+[15:34:46.492] [✓ PASS]:   Result: 100/100 - PASS
+[15:34:46.493] [🔒 SEC]: 
+🔍 Testing: File Upload Security
+[15:34:54.669] [✓ PASS]:   Result: 100/100 - PASS
+[15:34:54.964] [🔒 SEC]: 
+🏆 OVERALL SECURITY GRADE: B+ (VERY GOOD)
+[15:34:56.025] [🔒 SEC]: 📊 Security Score: 80.4/100
+[15:34:56.036] [INFO]: 
+🚀 PHASE 3: FUNCTIONALITY TESTING
+[15:34:56.072] [INFO]: 
+🚀 COMPREHENSIVE FUNCTIONALITY TESTING
+[15:34:56.091] [INFO]: ======================================================================
+[15:34:56.100] [INFO]: 
+🔍 Testing: Health Endpoint
+[15:34:58.156] [✓ PASS]:   Result: 95.0/100 (2.05s) - PASS
+[15:34:58.157] [INFO]: 
+🔍 Testing: Status Endpoint
+[15:35:00.199] [⚠ WARN]:   Result: 70.0/100 (2.04s) - WARN
+[15:35:00.201] [INFO]: 
+🔍 Testing: Examples Endpoint
+[15:35:02.257] [✓ PASS]:   Result: 80/100 (2.05s) - PASS
+[15:35:02.259] [INFO]: 
+🔍 Testing: Career Guidance - Basic
+[15:35:17.505] [✗ FAIL]:   Result: 30/100 (2.05s) - FAIL
+[15:35:17.506] [INFO]: 
+🔍 Testing: Career Guidance - Advanced
+[15:35:32.650] [✗ FAIL]:   Result: 53/100 (2.05s) - FAIL
+[15:35:32.651] [INFO]: 
+🔍 Testing: Career Guidance - Edge Cases
+[15:35:55.538] [✓ PASS]:   Result: 80/100 (2.04s) - PASS
+[15:35:55.539] [INFO]: 
+🔍 Testing: Response Structure Validation
+[15:36:05.633] [✓ PASS]:   Result: 100/100 (2.70s) - PASS
+[15:36:05.634] [INFO]: 
+🔍 Testing: Content Quality Analysis
+[15:36:09.724] [✗ FAIL]:   Result: 0/100 (4.09s) - FAIL
+[15:36:09.724] [INFO]: 
+🏆 OVERALL FUNCTIONALITY SCORE: 63.5/100
+[15:36:09.725] [⚡ PERF]: 
+⚡ PHASE 4: PERFORMANCE TESTING
+[15:36:09.725] [⚡ PERF]: 
+⚡ COMPREHENSIVE PERFORMANCE TESTING
+[15:36:09.726] [⚡ PERF]: ======================================================================
+[15:36:09.726] [⚡ PERF]: 
+🔍 Testing: Response Time Analysis
+[15:37:10.765] [✗ FAIL]:   Result: 0/100 - POOR
+[15:37:10.766] [⚡ PERF]: 
+🔍 Testing: Concurrent Users Simulation
+[15:37:10.767] [⚡ PERF]:   Simulating 10 concurrent users
+[15:37:14.838] [✗ FAIL]:   Result: 40/100 - POOR
+[15:37:14.839] [⚡ PERF]: 
+🔍 Testing: Load Testing
+[15:37:14.839] [⚡ PERF]:   Executing 20 sequential requests
+[15:38:37.094] [✗ FAIL]:   Result: 40/100 - POOR
+[15:38:37.095] [⚡ PERF]: 
+🔍 Testing: Memory Usage Analysis
+[15:38:49.223] [✓ PASS]:   Result: 85/100 - GOOD
+[15:38:49.224] [⚡ PERF]: 
+🔍 Testing: Large Payload Handling
+[15:38:51.261] [✓ PASS]:   Result: 75/100 - GOOD
+[15:38:51.261] [INFO]: 
+⏱️  TOTAL TEST DURATION: 0:07:32.627417
+[15:38:51.262] [INFO]: 
+📊 PHASE 5: REPORT GENERATION
+[15:38:51.262] [INFO]: 
+📊 GENERATING COMPREHENSIVE TEST REPORT
+[15:38:51.263] [INFO]: ======================================================================
+[15:38:51.263] [INFO]: 
+==========================================================================================
+[15:38:51.264] [🎉 SUCCESS]: 🏆 ENTERPRISE-GRADE COMPREHENSIVE TEST REPORT
+[15:38:51.264] [INFO]: ==========================================================================================
+[15:38:51.264] [INFO]: 
+📊 EXECUTIVE SUMMARY:
+[15:38:51.265] [INFO]:    Total Tests Executed: 5
+[15:38:51.266] [✓ PASS]:    Tests Passed: 5
+[15:38:51.266] [INFO]:    Tests Failed: 0
+[15:38:51.266] [✓ PASS]:    Overall Success Rate: 100.0%
+[15:38:51.267] [INFO]: 
+📋 CATEGORY BREAKDOWN:
+[15:38:51.267] [✓ PASS]:    Connectivity: 5/5 (100.0%)
+[15:38:51.267] [⚡ PERF]: 
+⚡ PERFORMANCE SUMMARY:
+[15:38:51.268] [✓ PASS]:    Average Response Time: 2.38s
+[15:38:51.268] [INFO]:    Fastest Response: 2.04s
+[15:38:51.269] [INFO]:    Slowest Response: 4.09s
+[15:38:51.269] [🔒 SEC]: 
+🔒 SECURITY SUMMARY:
+[15:38:51.269] [INFO]:    Security Tests Conducted: 6
+[15:38:51.269] [✗ FAIL]:    Total Issues Found: 11
+[15:38:51.269] [✗ FAIL]:    Critical Issues: 2
+[15:38:51.270] [INFO]: 
+🎯 OVERALL SYSTEM GRADE:
+[15:38:51.270] [✓ PASS]:    System Grade: B+
+[15:38:51.270] [✓ PASS]:    Assessment: VERY GOOD - Minor Issues
+[15:38:51.270] [INFO]: 
+📋 TOP RECOMMENDATIONS:
+[15:38:51.271] [✗ FAIL]:    • URGENT: Address critical security vulnerabilities
+[15:38:51.271] [INFO]: ==========================================================================================
+[15:38:51.271] [INFO]: ✓ JSON report: test_reports\comprehensive_test_report.json
+[15:38:51.272] [INFO]: ✓ CSV report: test_reports\test_results.csv
+[15:38:51.272] [INFO]: ✓ HTML report: test_reports\test_report.html
+[15:38:51.273] [🎉 SUCCESS]: 
+📁 Reports saved to: test_reports/
+[15:38:51.273] [🎉 SUCCESS]: 
+🎉 ENTERPRISE TEST SUITE COMPLETED - OUTSTANDING RESULTS!
+[15:38:51.273] [INFO]: Final Success Rate: 100.0% (5/5)
+[15:38:51.274] [INFO]: Detailed reports available in: test_reports/
+[15:38:51.274] [INFO]: 
+📊 GENERATING COMPREHENSIVE TEST REPORT
+[15:38:51.274] [INFO]: ======================================================================
+[15:38:51.274] [INFO]: 
+==========================================================================================
+[15:38:51.274] [🎉 SUCCESS]: 🏆 ENTERPRISE-GRADE COMPREHENSIVE TEST REPORT
+[15:38:51.275] [INFO]: ==========================================================================================
+[15:38:51.275] [INFO]: 
+📊 EXECUTIVE SUMMARY:
+[15:38:51.275] [INFO]:    Total Tests Executed: 5
+[15:38:51.275] [✓ PASS]:    Tests Passed: 5
+[15:38:51.276] [INFO]:    Tests Failed: 0
+[15:38:51.276] [✓ PASS]:    Overall Success Rate: 100.0%
+[15:38:51.276] [INFO]: 
+📋 CATEGORY BREAKDOWN:
+[15:38:51.276] [✓ PASS]:    Connectivity: 5/5 (100.0%)
+[15:38:51.277] [⚡ PERF]: 
+⚡ PERFORMANCE SUMMARY:
+[15:38:51.277] [✓ PASS]:    Average Response Time: 2.38s
+[15:38:51.277] [INFO]:    Fastest Response: 2.04s
+[15:38:51.277] [INFO]:    Slowest Response: 4.09s
+[15:38:51.277] [🔒 SEC]: 
+🔒 SECURITY SUMMARY:
+[15:38:51.278] [INFO]:    Security Tests Conducted: 6
+[15:38:51.278] [✗ FAIL]:    Total Issues Found: 11
+[15:38:51.278] [✗ FAIL]:    Critical Issues: 2
+[15:38:51.278] [INFO]: 
+🎯 OVERALL SYSTEM GRADE:
+[15:38:51.279] [✓ PASS]:    System Grade: B+
+[15:38:51.279] [✓ PASS]:    Assessment: VERY GOOD - Minor Issues
+[15:38:51.279] [INFO]: 
+📋 TOP RECOMMENDATIONS:
+[15:38:51.279] [✗ FAIL]:    • URGENT: Address critical security vulnerabilities
+[15:38:51.280] [INFO]: ==========================================================================================
+[15:38:51.280] [INFO]: ✓ JSON report: test_reports\comprehensive_test_report.json
+[15:38:51.281] [INFO]: ✓ CSV report: test_reports\test_results.csv
+[15:38:51.281] [INFO]: ✓ HTML report: test_reports\test_report.html
+[15:38:51.281] [🎉 SUCCESS]: 
+📁 Reports saved to: test_reports/
+[16:26:33.585] [INFO]: Enterprise-grade testing framework initialized
+[16:26:33.585] [INFO]: ==========================================================================================
+[16:26:33.586] [INFO]: 🚀 ENTERPRISE-GRADE COMPREHENSIVE TEST SUITE
+[16:26:33.586] [INFO]: ==========================================================================================
+[16:26:33.586] [INFO]: Target API: http://localhost:5000
+[16:26:33.586] [INFO]: Test Mode: Enterprise Comprehensive
+[16:26:33.586] [INFO]: Output Directory: test_reports
+[16:26:33.587] [INFO]: Parallel Testing: Enabled
+[16:26:33.587] [INFO]: 
+📡 PHASE 1: CONNECTIVITY & INFRASTRUCTURE
+[16:26:33.587] [INFO]: 
+🔍 COMPREHENSIVE SERVER CONNECTIVITY TESTING
+[16:26:33.587] [INFO]: ======================================================================
+[16:26:33.590] [✓ PASS]: ✓ TCP connection to localhost:5000 successful
+[16:26:36.328] [✓ PASS]: ✓ HTTP response: 200 OK
+[16:26:36.329] [INFO]: ℹ SSL test skipped (HTTP endpoint)
+[16:26:38.943] [✓ PASS]: ✓ Response headers: 3/3 standard headers
+[16:26:41.587] [INFO]: ℹ Service: Enhanced Career Guidance AI - Updated API Key Configuration
+[16:26:41.587] [INFO]: ℹ Version: v2.6.0-final-api-key-updated
+[16:26:41.588] [🎉 SUCCESS]: ✅ Connectivity tests: 100.0% success rate
+[16:26:41.588] [🔒 SEC]: 
+🔒 PHASE 2: SECURITY ANALYSIS
+[16:26:41.588] [🔒 SEC]: 
+🔒 COMPREHENSIVE SECURITY ANALYSIS
+[16:26:41.589] [🔒 SEC]: ======================================================================
+[16:26:41.589] [🔒 SEC]: 
+🔍 Testing: HTTP Security Headers
+[16:26:44.397] [✓ PASS]:   Result: 80/100 - PASS
+[16:26:44.399] [🔒 SEC]: 
+🔍 Testing: Input Validation & Sanitization
+[16:28:28.047] [✓ PASS]:   Result: 88/100 - PASS
+[16:28:28.049] [🔒 SEC]: 
+🔍 Testing: Authentication & Authorization
+[16:28:38.689] [✓ PASS]:   Result: 100/100 - PASS
+[16:28:38.690] [🔒 SEC]: 
+🔍 Testing: SQL Injection Protection
+[16:29:51.101] [✗ FAIL]:   Result: 36/100 - FAIL
+[16:29:51.102] [🔒 SEC]: 
+🔍 Testing: XSS Protection
+[16:30:17.564] [✓ PASS]:   Result: 100/100 - PASS
+[16:30:17.564] [🔒 SEC]: 
+🔍 Testing: CSRF Protection
+[16:30:25.890] [✓ PASS]:   Result: 90/100 - PASS
+[16:30:25.892] [🔒 SEC]: 
+🔍 Testing: Rate Limiting & DoS Protection
+[16:30:25.893] [🔒 SEC]:   Testing basic rate limiting...
+[16:30:32.949] [🔒 SEC]:   Testing concurrent request handling...
+[16:30:45.018] [✗ FAIL]:   Result: 0/100 - FAIL
+[16:30:45.018] [🔒 SEC]: 
+🔍 Testing: Information Disclosure

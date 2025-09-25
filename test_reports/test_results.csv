@@ -1,0 +1,6 @@
+Test Name,Category,Success,Status Code,Response Time,Error Message,Severity,Timestamp
+Basic TCP Connection,Connectivity,True,,,,INFO,2025-09-25T15:31:18.638717
+HTTP Response,Connectivity,True,,,,INFO,2025-09-25T15:31:20.656594
+SSL/TLS Configuration,Connectivity,True,,,,INFO,2025-09-25T15:31:20.657301
+Response Headers,Connectivity,True,,,,INFO,2025-09-25T15:31:22.703452
+Server Information,Connectivity,True,,,,INFO,2025-09-25T15:31:24.775786

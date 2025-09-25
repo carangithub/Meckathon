@@ -1,0 +1,87 @@
+2025-09-25 10:26:21,836 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:26:21,836 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:26:21,836 - __main__ - INFO - Debug mode: True
+2025-09-25 10:26:21,836 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:26:21,836 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:26:21,836 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:26:21,836 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:26:21,836 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:26:21,851 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:26:21,851 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:26:21,852 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:26:22,460 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:26:22,460 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:26:22,460 - __main__ - INFO - Debug mode: True
+2025-09-25 10:26:22,460 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:26:22,460 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:26:22,460 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:26:22,460 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:26:22,460 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:26:22,468 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:26:22,471 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:26:36,459 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:26:36] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-25 10:26:36,571 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:26:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-25 10:29:39,604 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:29:39,604 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:29:39,604 - __main__ - INFO - Debug mode: True
+2025-09-25 10:29:39,604 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:29:39,604 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:29:39,604 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:29:39,604 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:29:39,604 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:29:39,620 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:29:39,620 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:29:39,621 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:29:40,201 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:29:40,201 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:29:40,201 - __main__ - INFO - Debug mode: True
+2025-09-25 10:29:40,201 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:29:40,201 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:29:40,201 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:29:40,201 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:29:40,201 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:29:40,208 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:29:40,210 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:29:49,518 - werkzeug - INFO - 172.20.223.134 - - [25/Sep/2025 10:29:49] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-25 10:29:49,626 - werkzeug - INFO - 172.20.223.134 - - [25/Sep/2025 10:29:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-25 10:31:00,896 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:31:00] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-25 10:31:34,527 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:31:34] "GET /api/v1/health HTTP/1.1" 200 -
+2025-09-25 10:32:25,842 - __main__ - INFO - Processing career guidance request: How do I start a tech startup?...
+2025-09-25 10:32:39,603 - __main__ - INFO - Career guidance response generated successfully
+2025-09-25 10:32:39,603 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:32:39] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 10:32:56,750 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:32:56,750 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:32:56,750 - __main__ - INFO - Debug mode: True
+2025-09-25 10:32:56,750 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:32:56,750 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:32:56,750 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:32:56,750 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:32:56,750 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:32:56,788 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.223.134:5000
+2025-09-25 10:32:56,788 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 10:32:56,790 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 10:32:57,411 - __main__ - INFO - Flask app created successfully with application factory pattern
+2025-09-25 10:32:57,411 - __main__ - INFO - Starting Career Guidance API on 0.0.0.0:5000
+2025-09-25 10:32:57,411 - __main__ - INFO - Debug mode: True
+2025-09-25 10:32:57,411 - __main__ - INFO - API Documentation available at endpoints:
+2025-09-25 10:32:57,411 - __main__ - INFO -   GET /api/v1/health - Health check
+2025-09-25 10:32:57,411 - __main__ - INFO -   GET /api/v1/status - API status and info
+2025-09-25 10:32:57,411 - __main__ - INFO -   GET /api/v1/examples - Example queries
+2025-09-25 10:32:57,411 - __main__ - INFO -   POST /api/v1/career-guidance - Main guidance endpoint
+2025-09-25 10:32:57,418 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 10:32:57,420 - werkzeug - INFO -  * Debugger PIN: 329-147-781
+2025-09-25 10:33:31,915 - __main__ - INFO - Processing career guidance request: i want to learn python, how do i do that?...
+2025-09-25 10:33:44,565 - __main__ - INFO - Career guidance response generated successfully
+2025-09-25 10:33:44,566 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:33:44] "POST /api/v1/career-guidance HTTP/1.1" 200 -
+2025-09-25 10:35:26,163 - __main__ - INFO - Processing career guidance request: How do I start a tech startup?...
+2025-09-25 10:35:39,051 - __main__ - INFO - Career guidance response generated successfully
+2025-09-25 10:35:39,051 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 10:35:39] "POST /api/v1/career-guidance HTTP/1.1" 200 -
